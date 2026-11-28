@@ -1,0 +1,121 @@
+=== A3_baselines | 20261124_180912_rev_baselines | started 2026-11-24 18:09:12
+MATLAB 26.1.0.3346908 (R2026a) Update 5
+EIDORS 3.12
+Hypothesis: linear AEA undercovers CoV/GI (misses the resolution and threshold terms); conformal and quantile reach ~0.95 in the prior with widths like shiftP; under the wider prior all absolute intervals lose coverage
+ EIDORS:[Removed 1675 objects with 269054576 bytes from cache]
+A3 calibration 10/200
+ EIDORS:[Removed 1586 objects with 268760496 bytes from cache]
+A3 calibration 20/200
+ EIDORS:[Removed 1602 objects with 269099393 bytes from cache]
+A3 calibration 30/200
+ EIDORS:[Removed 1508 objects with 269025360 bytes from cache]
+A3 calibration 40/200
+ EIDORS:[Removed 1456 objects with 268751855 bytes from cache]
+A3 calibration 50/200
+A3 calibration 60/200
+ EIDORS:[Removed 1765 objects with 268751038 bytes from cache]
+A3 calibration 70/200
+ EIDORS:[Removed 2951 objects with 268684321 bytes from cache]
+A3 calibration 80/200
+ EIDORS:[Removed 3160 objects with 270188892 bytes from cache]
+A3 calibration 90/200
+ EIDORS:[Removed 1679 objects with 274470756 bytes from cache]
+A3 calibration 100/200
+ EIDORS:[Removed 1645 objects with 272005266 bytes from cache]
+A3 calibration 110/200
+A3 calibration 120/200
+ EIDORS:[Removed 1790 objects with 269028028 bytes from cache]
+A3 calibration 130/200
+ EIDORS:[Removed 1695 objects with 268753625 bytes from cache]
+A3 calibration 140/200
+ EIDORS:[Removed 1685 objects with 268758427 bytes from cache]
+A3 calibration 150/200
+ EIDORS:[Removed 1692 objects with 268848364 bytes from cache]
+A3 calibration 160/200
+A3 calibration 170/200
+ EIDORS:[Removed 1648 objects with 268846801 bytes from cache]
+A3 calibration 180/200
+ EIDORS:[Removed 1774 objects with 268807120 bytes from cache]
+A3 calibration 190/200
+ EIDORS:[Removed 1711 objects with 268647492 bytes from cache]
+A3 calibration 200/200
+A3 test 1/40  m=-0.083 rot=+8.6 deg
+A3 test 2/40  m=-0.054 rot=+4.9 deg
+A3 test 3/40  m=-0.018 rot=+10.6 deg
+A3 test 4/40  m=-0.038 rot=+1.3 deg
+A3 test 5/40  m=+0.013 rot=-9.1 deg
+A3 test 6/40  m=+0.009 rot=+1.2 deg
+A3 test 7/40  m=+0.061 rot=+0.2 deg
+A3 test 8/40  m=+0.084 rot=-6.7 deg
+ EIDORS:[Removed 3121 objects with 268467703 bytes from cache]
+A3 test 9/40  m=+0.004 rot=+5.1 deg
+A3 test 10/40  m=-0.015 rot=+6.9 deg
+A3 test 11/40  m=-0.086 rot=+5.8 deg
+A3 test 12/40  m=+0.080 rot=+3.0 deg
+A3 test 13/40  m=-0.016 rot=-9.1 deg
+A3 test 14/40  m=+0.016 rot=+4.8 deg
+A3 test 15/40  m=-0.057 rot=-5.7 deg
+A3 test 16/40  m=-0.011 rot=-3.9 deg
+A3 test 17/40  m=-0.006 rot=-6.5 deg
+A3 test 18/40  m=-0.080 rot=+12.8 deg
+A3 test 19/40  m=+0.085 rot=+8.3 deg
+A3 test 20/40  m=-0.068 rot=+4.2 deg
+A3 test 21/40  m=+0.075 rot=-6.4 deg
+A3 test 22/40  m=-0.090 rot=+4.9 deg
+A3 test 23/40  m=+0.098 rot=-11.0 deg
+ EIDORS:[Removed 1840 objects with 268683240 bytes from cache]
+A3 test 24/40  m=-0.079 rot=-0.2 deg
+A3 test 25/40  m=-0.020 rot=+4.4 deg
+A3 test 26/40  m=-0.086 rot=+13.1 deg
+A3 test 27/40  m=-0.096 rot=+14.9 deg
+A3 test 28/40  m=+0.044 rot=+9.3 deg
+A3 test 29/40  m=-0.092 rot=-1.3 deg
+A3 test 30/40  m=-0.096 rot=+5.7 deg
+A3 test 31/40  m=-0.083 rot=+6.2 deg
+A3 test 32/40  m=-0.044 rot=-3.7 deg
+A3 test 33/40  m=-0.014 rot=+2.4 deg
+A3 test 34/40  m=-0.096 rot=+3.8 deg
+A3 test 35/40  m=-0.008 rot=-11.7 deg
+A3 test 36/40  m=+0.034 rot=+4.9 deg
+A3 test 37/40  m=+0.035 rot=+2.4 deg
+A3 test 38/40  m=+0.059 rot=-5.7 deg
+ EIDORS:[Removed 1840 objects with 268683240 bytes from cache]
+A3 test 39/40  m=-0.083 rot=-3.3 deg
+A3 test 40/40  m=+0.079 rot=-2.6 deg
+        <strong>index</strong>          <strong>interval</strong>       <strong>cov_min</strong>    <strong>cov_max</strong>    <strong>n_not_below</strong>    <strong>n_methods</strong>     <strong>hw_min</strong>       <strong>hw_max</strong>     <strong>winkler_median</strong>
+    <strong>_____________</strong>    <strong>_____________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>______________</strong>
+
+    {'GI'       }    {'noise'    }    0.0725     0.3575          0             8        0.0019596    0.013097        0.62812   
+    {'GI'       }    {'shiftP'   }    0.8575      0.975          7             8          0.03346    0.057317        0.11289   
+    {'GI'       }    {'modP'     }     0.885       0.99          8             8         0.033989     0.05923         0.1089   
+    {'GI'       }    {'cal'      }    0.8325      0.975          7             8         0.022774    0.029226       0.078745   
+    {'GI'       }    {'aea_shift'}    0.9525          1          8             8         0.070053     0.11326        0.19158   
+    {'GI'       }    {'aea_mod'  }    0.9775          1          8             8         0.075696     0.11774        0.19046   
+    {'GI'       }    {'quant'    }    0.8625      0.945          7             8         0.035183    0.057028        0.10817   
+    {'GI'       }    {'conf'     }     0.825      0.985          7             8         0.035506     0.05678        0.10496   
+    {'CoV'      }    {'noise'    }         0     0.2975          0             8          0.10502     0.90187         63.594   
+    {'CoV'      }    {'shiftP'   }      0.89     0.9525          8             8            2.456      4.7716         6.9101   
+    {'CoV'      }    {'modP'     }    0.8975     0.9725          8             8            3.036      8.9278         9.8993   
+    {'CoV'      }    {'cal'      }     0.925          1          8             8           1.5266      1.9924         3.4963   
+    {'CoV'      }    {'aea_shift'}      0.28       0.74          0             8           1.4699      2.6746         22.138   
+    {'CoV'      }    {'aea_mod'  }     0.375     0.7325          0             8           1.5229      2.7375         22.923   
+    {'CoV'      }    {'quant'    }    0.9125          1          8             8           2.6009      5.0414         6.4087   
+    {'CoV'      }    {'conf'     }     0.955          1          8             8            2.911      5.5954         7.0498   
+    {'RL'       }    {'noise'    }     0.055     0.3075          0             8        0.0027885    0.020021        0.69677   
+    {'RL'       }    {'shiftP'   }     0.885     0.9975          8             8         0.027814    0.089932        0.11301   
+    {'RL'       }    {'modP'     }       0.9     0.9975          8             8         0.029787     0.13943        0.13543   
+    {'RL'       }    {'cal'      }    0.8075       0.95          5             8         0.018272    0.043561        0.10261   
+    {'RL'       }    {'aea_shift'}    0.5675     0.9825          6             8         0.035376    0.077601        0.14199   
+    {'RL'       }    {'aea_mod'  }    0.5975     0.9775          6             8         0.035671    0.080102        0.15247   
+    {'RL'       }    {'quant'    }    0.9025          1          8             8         0.035105    0.094897        0.12339   
+    {'RL'       }    {'conf'     }    0.9075          1          8             8         0.040896     0.10742        0.12225   
+    {'dEELI_rel'}    {'noise'    }         0       0.23          0             8        0.0052796    0.024577         0.9693   
+    {'dEELI_rel'}    {'shiftP'   }    0.8825     0.9725          4             8        0.0087198    0.026457       0.028313   
+    {'dEELI_rel'}    {'modP'     }         1          1          8             8         0.065199     0.07427        0.13125   
+    {'dEELI_rel'}    {'cal'      }    0.8975     0.9675          4             8        0.0078085    0.023316       0.022625   
+    {'dEELI_rel'}    {'aea_shift'}         0     0.2625          0             8        0.0080062    0.025808         0.8438   
+    {'dEELI_rel'}    {'aea_mod'  }         0     0.2575          0             8         0.008213    0.025811        0.87419   
+    {'dEELI_rel'}    {'quant'    }    0.8975     0.9625          6             8          0.00884    0.023498       0.025184   
+    {'dEELI_rel'}    {'conf'     }      0.93     0.9975          8             8        0.0094971    0.027085       0.024209   
+
+=== 20261124_180912_rev_baselines finished: OK (4863.2 s)

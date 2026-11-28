@@ -1,0 +1,101 @@
+=== A3_baselines | 20261127_202637_rev_baselines_misboth_cs | started 2026-11-27 20:26:37
+MATLAB 26.1.0.3346908 (R2026a) Update 5
+EIDORS 3.12
+Hypothesis: A3 on the E10 case streams: shiftP / modP / cal identical to E10
+A3 calibration 10/200
+A3 calibration 20/200
+A3 calibration 30/200
+A3 calibration 40/200
+A3 calibration 50/200
+A3 calibration 60/200
+A3 calibration 70/200
+A3 calibration 80/200
+A3 calibration 90/200
+A3 calibration 100/200
+A3 calibration 110/200
+A3 calibration 120/200
+A3 calibration 130/200
+A3 calibration 140/200
+A3 calibration 150/200
+A3 calibration 160/200
+A3 calibration 170/200
+A3 calibration 180/200
+A3 calibration 190/200
+A3 calibration 200/200
+A3 test 1/40  m=-0.124 rot=+14.3 deg
+A3 test 2/40  m=-0.081 rot=+8.2 deg
+A3 test 3/40  m=-0.027 rot=+17.6 deg
+A3 test 4/40  m=-0.057 rot=+2.2 deg
+A3 test 5/40  m=+0.020 rot=-15.1 deg
+A3 test 6/40  m=+0.014 rot=+1.9 deg
+A3 test 7/40  m=+0.092 rot=+0.4 deg
+A3 test 8/40  m=+0.125 rot=-11.1 deg
+A3 test 9/40  m=+0.007 rot=+8.4 deg
+A3 test 10/40  m=-0.023 rot=+11.6 deg
+A3 test 11/40  m=-0.128 rot=+9.6 deg
+A3 test 12/40  m=+0.120 rot=+5.0 deg
+A3 test 13/40  m=-0.024 rot=-15.2 deg
+A3 test 14/40  m=+0.025 rot=+8.0 deg
+A3 test 15/40  m=-0.086 rot=-9.6 deg
+A3 test 16/40  m=-0.016 rot=-6.5 deg
+A3 test 17/40  m=-0.010 rot=-10.8 deg
+A3 test 18/40  m=-0.120 rot=+21.4 deg
+A3 test 19/40  m=+0.128 rot=+13.8 deg
+A3 test 20/40  m=-0.102 rot=+7.1 deg
+A3 test 21/40  m=+0.112 rot=-10.7 deg
+A3 test 22/40  m=-0.134 rot=+8.2 deg
+A3 test 23/40  m=+0.148 rot=-18.3 deg
+A3 test 24/40  m=-0.118 rot=-0.3 deg
+A3 test 25/40  m=-0.029 rot=+7.3 deg
+A3 test 26/40  m=-0.128 rot=+21.9 deg
+A3 test 27/40  m=-0.144 rot=+24.9 deg
+A3 test 28/40  m=+0.066 rot=+15.4 deg
+A3 test 29/40  m=-0.138 rot=-2.2 deg
+A3 test 30/40  m=-0.144 rot=+9.6 deg
+A3 test 31/40  m=-0.125 rot=+10.4 deg
+A3 test 32/40  m=-0.066 rot=-6.1 deg
+A3 test 33/40  m=-0.021 rot=+4.1 deg
+A3 test 34/40  m=-0.144 rot=+6.4 deg
+A3 test 35/40  m=-0.011 rot=-19.5 deg
+A3 test 36/40  m=+0.051 rot=+8.1 deg
+A3 test 37/40  m=+0.052 rot=+3.9 deg
+A3 test 38/40  m=+0.089 rot=-9.5 deg
+A3 test 39/40  m=-0.125 rot=-5.4 deg
+A3 test 40/40  m=+0.118 rot=-4.3 deg
+        <strong>index</strong>          <strong>interval</strong>       <strong>cov_min</strong>    <strong>cov_max</strong>    <strong>n_not_below</strong>    <strong>n_methods</strong>     <strong>hw_min</strong>       <strong>hw_max</strong>     <strong>winkler_median</strong>
+    <strong>_____________</strong>    <strong>_____________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>______________</strong>
+
+    {'GI'       }    {'noise'    }    0.0525       0.35          0             8        0.0020465    0.013302        0.76751   
+    {'GI'       }    {'shiftP'   }       0.7     0.8925          2             8         0.033471    0.057226        0.19602   
+    {'GI'       }    {'modP'     }     0.705      0.975          3             8         0.034032    0.059339        0.15738   
+    {'GI'       }    {'cal'      }      0.71       0.95          6             8         0.022779    0.029227       0.088351   
+    {'GI'       }    {'aea_shift'}      0.91       0.98          8             8         0.071842     0.10681        0.20841   
+    {'GI'       }    {'aea_mod'  }     0.925          1          8             8         0.074402     0.11029        0.21232   
+    {'GI'       }    {'quant'    }    0.7025       0.92          3             8         0.035183    0.057028        0.17263   
+    {'GI'       }    {'conf'     }      0.73     0.9325          5             8         0.035506     0.05678        0.16582   
+    {'CoV'      }    {'noise'    }         0      0.235          0             8          0.11408       0.858          70.26   
+    {'CoV'      }    {'shiftP'   }    0.6375     0.8425          0             8           2.4584      4.7719         21.762   
+    {'CoV'      }    {'modP'     }       0.7     0.9275          4             8             3.03       8.928         16.082   
+    {'CoV'      }    {'cal'      }     0.735     0.8575          1             8           1.5296      1.9893         12.904   
+    {'CoV'      }    {'aea_shift'}    0.4675        0.6          0             8           1.6017      2.8433         38.472   
+    {'CoV'      }    {'aea_mod'  }      0.45     0.6175          0             8           1.6579      2.9114         37.428   
+    {'CoV'      }    {'quant'    }    0.6575      0.825          0             8           2.6009      5.0414          20.79   
+    {'CoV'      }    {'conf'     }    0.7775     0.8875          5             8            2.911      5.5954         16.893   
+    {'RL'       }    {'noise'    }    0.0025     0.1725          0             8        0.0032509     0.01871         1.3065   
+    {'RL'       }    {'shiftP'   }    0.5675     0.8225          0             8         0.027899    0.089952         0.3438   
+    {'RL'       }    {'modP'     }    0.6675       0.85          1             8         0.029867     0.13931        0.37327   
+    {'RL'       }    {'cal'      }     0.595        0.7          0             8         0.018331    0.043542        0.36953   
+    {'RL'       }    {'aea_shift'}      0.47      0.875          1             8         0.041708     0.08125        0.47427   
+    {'RL'       }    {'aea_mod'  }      0.52      0.875          1             8         0.041984    0.083875        0.51192   
+    {'RL'       }    {'quant'    }    0.6825     0.9975          1             8         0.035105    0.094897        0.27205   
+    {'RL'       }    {'conf'     }    0.6825      0.975          3             8         0.040896     0.10742        0.24513   
+    {'dEELI_rel'}    {'noise'    }         0      0.355          0             8        0.0054992    0.027119        0.98137   
+    {'dEELI_rel'}    {'shiftP'   }       0.8      0.915          1             8        0.0090725    0.028887       0.041365   
+    {'dEELI_rel'}    {'modP'     }     0.995          1          8             8         0.065219    0.075342        0.13135   
+    {'dEELI_rel'}    {'cal'      }     0.815     0.9275          2             8         0.008154    0.025522       0.031807   
+    {'dEELI_rel'}    {'aea_shift'}     0.005     0.3975          0             8        0.0095077      0.0292        0.84251   
+    {'dEELI_rel'}    {'aea_mod'  }         0     0.3975          0             8        0.0099055    0.029203        0.87753   
+    {'dEELI_rel'}    {'quant'    }    0.8025        0.9          0             8          0.00884    0.023498        0.04061   
+    {'dEELI_rel'}    {'conf'     }    0.8675       0.93          2             8        0.0094971    0.027085       0.038889   
+
+=== 20261127_202637_rev_baselines_misboth_cs finished: OK (4240.8 s)

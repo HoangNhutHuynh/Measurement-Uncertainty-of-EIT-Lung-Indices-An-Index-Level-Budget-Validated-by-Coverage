@@ -1,0 +1,41 @@
+=== A2_pooled_contour | 20261123_153056_rev_pool | started 2026-11-23 15:30:56
+MATLAB 26.1.0.3346908 (R2026a) Update 5
+EIDORS 3.12
+Hypothesis: with the contour inside the prior the CoV bias of the pig data averages out and s_err grows; noise intervals cover the target in well under 95% of plausible geometries
+A2 pool pig_fixed : 1 variants, 100 draws
+A2 pool pig_random: 1 variants, 100 draws
+A2 pool contour3  : 3 variants, 300 draws
+A2 pool all9      : 9 variants, 900 draws
+         <strong>pool</strong>          <strong>index</strong>     <strong>n_variants</strong>    <strong>n_draws</strong>      <strong>b_mod</strong>        <strong>s_err</strong>        <strong>q025</strong>         <strong>q975</strong>  
+    <strong>______________</strong>    <strong>_______</strong>    <strong>__________</strong>    <strong>_______</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>_________</strong>    <strong>________</strong>
+
+    {'pig_fixed' }    {'GI' }        1           100        0.014729    0.021033    -0.026725    0.048376
+    {'pig_fixed' }    {'CoV'}        1           100          2.7031      1.8341     -0.55488      5.7348
+    {'pig_fixed' }    {'RL' }        1           100       0.0010581    0.023148     -0.03181    0.054836
+    {'pig_random'}    {'GI' }        1           100        0.021976    0.031234    -0.033635    0.075749
+    {'pig_random'}    {'CoV'}        1           100          2.6862      1.9636      -0.9198       5.855
+    {'pig_random'}    {'RL' }        1           100      -0.0042542    0.028484    -0.056053    0.050243
+    {'contour3'  }    {'GI' }        3           300        0.026621    0.025672    -0.025498    0.073461
+    {'contour3'  }    {'CoV'}        3           300        -0.30675      2.5949      -3.8132      5.5662
+    {'contour3'  }    {'RL' }        3           300       0.0044305    0.029981    -0.049012    0.066753
+    {'all9'      }    {'GI' }        9           900        0.029312    0.027237    -0.026147    0.085033
+    {'all9'      }    {'CoV'}        9           900         -1.1111      3.0498      -5.7653      5.7287
+    {'all9'      }    {'RL' }        9           900        0.001926    0.037969    -0.078814    0.079289
+
+         <strong>pool</strong>          <strong>index</strong>     <strong>recording</strong>    <strong>n_plateaus</strong>    <strong>excl_share</strong>    <strong>noise_cov_expected</strong>    <strong>median_hw_noise</strong>    <strong>median_hw_shift</strong>
+    <strong>______________</strong>    <strong>_______</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>__________________</strong>    <strong>_______________</strong>    <strong>_______________</strong>
+
+    {'pig_fixed' }    {'GI' }     {'all'}         50           0.26              0.498              0.02064           0.046102    
+    {'pig_fixed' }    {'CoV'}     {'all'}         50           0.76             0.3586               1.4487             3.8758    
+    {'pig_fixed' }    {'RL' }     {'all'}         50              0              0.788             0.035511           0.057632    
+    {'pig_random'}    {'GI' }     {'all'}         50            0.6             0.3864              0.02064           0.064602    
+    {'pig_random'}    {'CoV'}     {'all'}         50           0.76             0.3428               1.4487             4.1122    
+    {'pig_random'}    {'RL' }     {'all'}         50              0              0.724             0.035511           0.066182    
+    {'contour3'  }    {'GI' }     {'all'}         50           0.76            0.34547              0.02064           0.054385    
+    {'contour3'  }    {'CoV'}     {'all'}         50              0             0.4122               1.4487             5.2882    
+    {'contour3'  }    {'RL' }     {'all'}         50              0            0.72847             0.035511           0.068676    
+    {'all9'      }    {'GI' }     {'all'}         50            0.8            0.32442              0.02064           0.057235    
+    {'all9'      }    {'CoV'}     {'all'}         50           0.34            0.32622               1.4487             6.1506    
+    {'all9'      }    {'RL' }     {'all'}         50              0            0.66849             0.035511           0.082474    
+
+=== 20261123_153056_rev_pool finished: OK (0.6 s)
