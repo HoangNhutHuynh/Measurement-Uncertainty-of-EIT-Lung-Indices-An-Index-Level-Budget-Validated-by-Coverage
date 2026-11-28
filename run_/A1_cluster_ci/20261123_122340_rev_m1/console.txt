@@ -1,0 +1,81 @@
+=== A1_cluster_ci | 20261123_122340_rev_m1 | started 2026-11-23 12:23:40
+MATLAB 26.1.0.3346908 (R2026a) Update 5
+EIDORS 3.12
+Hypothesis: clustered test cases: cluster CIs of the E1 shift coverage are wider than the binomial band (design effect > 1)
+    <strong>source</strong>          <strong>method</strong>              <strong>index</strong>        <strong>interval</strong>     <strong>coverage</strong>     <strong>ci_lo</strong>     <strong>ci_hi</strong>     <strong>binom_halfwidth</strong>     <strong>deff</strong>      <strong>n_draws</strong>    <strong>n_rep</strong>
+    <strong>______</strong>    <strong>__________________</strong>    <strong>_____________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_______</strong>    <strong>______</strong>    <strong>_______________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>_____</strong>
+
+    {'E1'}    {'GN_laplace@0.3'}    {'GI'       }    {'shift'}      0.955        0.89         1       0.021359         8.1868      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'GI'       }    {'mod'  }       0.92        0.84      0.98       0.021359         6.9898      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'CoV'      }    {'shift'}       0.98        0.96     0.995       0.021359         1.5687      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'CoV'      }    {'mod'  }     0.9625      0.9325    0.9875       0.021359         2.2662      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'RL'       }    {'shift'}     0.9275       0.835         1       0.021359         9.5016      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'RL'       }    {'mod'  }     0.9275       0.835         1       0.021359         9.5016      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'dEELI_rel'}    {'shift'}      0.975      0.9625    0.9875       0.021359        0.71331      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'GI'       }    {'shift'}     0.9475      0.8825    0.9925       0.021359         6.4534      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'GI'       }    {'mod'  }     0.9925      0.9775         1       0.021359         2.8503      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'CoV'      }    {'shift'}       0.95       0.885      0.99       0.021359         6.0885      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'RL'       }    {'shift'}     0.9125       0.825    0.9875       0.021359         9.1326      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'RL'       }    {'mod'  }      0.915       0.825      0.99       0.021359         9.1248      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'dEELI_rel'}    {'shift'}     0.9575       0.935    0.9775       0.021359         1.1001      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'GI'       }    {'shift'}       0.96       0.915    0.9975       0.021359         4.9242      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'GI'       }    {'mod'  }      0.985       0.965         1       0.021359         2.2453      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'CoV'      }    {'shift'}     0.9725        0.92         1       0.021359         9.1462      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'RL'       }    {'shift'}     0.9125     0.82244     0.985       0.021359         8.5538      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'RL'       }    {'mod'  }      0.915       0.825      0.99       0.021359         9.1248      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'dEELI_rel'}    {'shift'}       0.92        0.89    0.9475       0.021359          1.169      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'GI'       }    {'shift'}      0.965        0.93      0.99       0.021359         2.8009      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'GI'       }    {'mod'  }       0.94      0.8725    0.9875       0.021359         6.3527      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'RL'       }    {'shift'}      0.945        0.87         1       0.021359         8.5315      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'RL'       }    {'mod'  }      0.945        0.87         1       0.021359         9.2021      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'dEELI_rel'}    {'shift'}     0.9175      0.8825    0.9475       0.021359         1.4584      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'GI'       }    {'shift'}       0.94       0.875      0.99       0.021359         6.3383      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'GI'       }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'RL'       }    {'shift'}       0.97      0.9375     0.995       0.021359         3.2063      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'RL'       }    {'mod'  }     0.9475     0.89994    0.9875       0.021359         4.1712      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'dEELI_rel'}    {'shift'}       0.92      0.8875    0.9475       0.021359         1.2826      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'GI'       }    {'shift'}     0.9575         0.9         1       0.021359          6.538      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'GI'       }    {'mod'  }       0.99       0.975         1       0.021359         1.8759      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'CoV'      }    {'mod'  }      0.995       0.985         1       0.021359          1.944      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'RL'       }    {'shift'}     0.8925      0.7925    0.9725       0.021359         9.3224      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'RL'       }    {'mod'  }     0.9225       0.845    0.9875       0.021359         7.6048      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'dEELI_rel'}    {'shift'}     0.9275      0.9025    0.9525       0.021359          1.083      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'GI'       }    {'shift'}     0.9325        0.85         1       0.021359         8.9836      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'GI'       }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'RL'       }    {'shift'}     0.9525        0.88         1       0.021359         9.1215      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'RL'       }    {'mod'  }     0.9475      0.8725         1       0.021359         9.1603      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'dEELI_rel'}    {'shift'}     0.9125       0.885      0.94       0.021359         1.0452      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'GI'       }    {'shift'}      0.975       0.925         1       0.021359         9.7739      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'GI'       }    {'mod'  }      0.975       0.925         1       0.021359         9.7739      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'RL'       }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'RL'       }    {'mod'  }     0.9975      0.9925         1       0.021359        0.96955      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'dEELI_rel'}    {'shift'}      0.955      0.9275    0.9775       0.021359         1.5157      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+
+[Warning: A1: D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261121_193349_lam_real has no per-case hits (rerun E2 after the revision).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('A1_cluster_ci', 'D:\Nhut\EIT_IdxUQ\experiments\A1_cluster_ci.m', 47)" style="font-weight:bold">A1_cluster_ci</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\experiments\A1_cluster_ci.m',47,0)">line 47</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_experiment', 'D:\Nhut\EIT_IdxUQ\logging\run_experiment.m', 19)" style="font-weight:bold">run_experiment</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\logging\run_experiment.m',19,0)">line 19</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_revision', 'D:\Nhut\EIT_IdxUQ\run_revision.m', 24)" style="font-weight:bold">run_revision</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\run_revision.m',24,0)">line 24</a>)] 
+[Warning: A1: D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261122_132315_greit2d has no per-case hits (rerun E2 after the revision).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('A1_cluster_ci', 'D:\Nhut\EIT_IdxUQ\experiments\A1_cluster_ci.m', 47)" style="font-weight:bold">A1_cluster_ci</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\experiments\A1_cluster_ci.m',47,0)">line 47</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_experiment', 'D:\Nhut\EIT_IdxUQ\logging\run_experiment.m', 19)" style="font-weight:bold">run_experiment</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\logging\run_experiment.m',19,0)">line 19</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_revision', 'D:\Nhut\EIT_IdxUQ\run_revision.m', 24)" style="font-weight:bold">run_revision</a> (<a href="matlab: opentoline('D:\Nhut\EIT_IdxUQ\run_revision.m',24,0)">line 24</a>)] 
+=== 20261123_122340_rev_m1 finished: OK (4.7 s)
