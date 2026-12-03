@@ -5440,3 +5440,835 @@ Edit data/data_registry.m.
     - primary_value = 0.0939914
 - Folder: D:\Nhut\EIT_IdxUQ\runs\A4_nmc_check\20261127_213719_rev_nmc
 - Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_113454_rev_lam_real_rec | E1_sim_coverage | OK
+- Started: 2026-12-02 11:34:54 | duration: 2918.9 s | seed: 1 | tag: rev_lam_real_rec
+- Hypothesis: dEELI_rel ensemble on the recording path: shift interval at nominal coverage; GI, CoV, RL identical to 20261121_190300_lam_real
+- Changes vs previous run (20261122_125730_greit2d): 121
+    - `recon.methods`: {GN_noser@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1} -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1}
+    - `e2.n_outer`: 30 -> 20
+    - `e9.n_ens`: <absent> -> 60
+    - `e9.ens_seed`: <absent> -> 91
+    - `e9.amp_eeli`: <absent> -> [0.02 0.05 0.1 0.2 0.3 0.4 0.5 0.6]
+    - `e9.amp_tidal`: <absent> -> [0.01 0.02 0.05 0.1 0.2 0.3]
+    - `e10.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `e10.n_ens`: <absent> -> 100
+    - `e10.ens_seed`: <absent> -> 31
+    - `e10.ens_pat_seed`: <absent> -> 101
+    - `e10.n_contrast`: <absent> -> 4
+    - `e10.n_prior`: <absent> -> 40
+    - `e10.n_prior_rep`: <absent> -> 10
+    - `e10.prior_seed`: <absent> -> 57
+    - `e10.prior_pat_seed`: <absent> -> 103
+    - `e10.diff_indices`: <absent> -> {GI, CoV, RL}
+    - `e10.n_boot`: <absent> -> 2000
+    - `e10.boot_seed`: <absent> -> 105
+    - `e10.case_seed`: <absent> -> 7001
+    - `e10.pattern.vd_grad`: <absent> -> [0.2 1]
+    - `e10.pattern.left_factor`: <absent> -> [0.75 1.05]
+    - `e10.pattern.patch_sd`: <absent> -> [0.15 0.45]
+    - `e10.pattern.eeli_grad`: <absent> -> [0.2 0.8]
+    - `e10.pattern.lung_c_jit`: <absent> -> 0.03
+    - `e10.pattern.lung_r_jit`: <absent> -> 0.1
+    - `e10.contrast.d_vd_grad`: <absent> -> [-0.4 0.4]
+    - `e10.contrast.f_patch_sd`: <absent> -> [0.5 1.5]
+    - `e11.dataset`: <absent> -> dargaville_icm2010
+    - `e11.method`: <absent> -> GN_noser@1
+    - `e11.contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `e11.m_offset`: <absent> -> [0 -0.15 0.15]
+    - `e11.patterns`: <absent> -> {fixed, random}
+    - `e11.n_ens`: <absent> -> 100
+    - `e11.ens_seed`: <absent> -> 71
+    - `e11.pat_seed`: <absent> -> 111
+    - `e11.e7_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E7_real_shift\20261122_123948_shift_diff_raw
+    - `a1.e1_dirs`: <absent> -> {D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261121_190300_lam_real, D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261122_125730_greit2d}
+    - `a1.e2_dirs`: <absent> -> {D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261121_193349_lam_real, D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261122_132315_greit2d}
+    - `a1.keep`: <absent> -> {^GN_, ^GREIT}
+    - `a1.e1_rep`: <absent> -> 10
+    - `a1.n_boot`: <absent> -> 4000
+    - `a1.boot_seed`: <absent> -> 107
+    - `a2.dataset`: <absent> -> dargaville_icm2010
+    - `a2.e11_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E11_real_contour\20261123_122345_rev_contour
+    - `a2.e7_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E7_real_shift\20261122_123948_shift_diff_raw
+    - `a2.pools(1).name`: <absent> -> pig_fixed
+    - `a2.pools(1).contours`: <absent> -> {pig_23kg}
+    - `a2.pools(1).m_offset`: <absent> -> 0
+    - `a2.pools(1).patterns`: <absent> -> {fixed}
+    - `a2.pools(2).name`: <absent> -> pig_random
+    - `a2.pools(2).contours`: <absent> -> {pig_23kg}
+    - `a2.pools(2).m_offset`: <absent> -> 0
+    - `a2.pools(2).patterns`: <absent> -> {random}
+    - `a2.pools(3).name`: <absent> -> contour3
+    - `a2.pools(3).contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `a2.pools(3).m_offset`: <absent> -> 0
+    - `a2.pools(3).patterns`: <absent> -> {random}
+    - `a2.pools(4).name`: <absent> -> all9
+    - `a2.pools(4).contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `a2.pools(4).m_offset`: <absent> -> [-0.15 0 0.15]
+    - `a2.pools(4).patterns`: <absent> -> {random}
+    - `e10m.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `e10m.scen(1).name`: <absent> -> mis_geom
+    - `e10m.scen(1).test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10m.scen(1).test_rot_range`: <absent> -> [-25 25]
+    - `e10m.scen(1).test_pattern.vd_grad`: <absent> -> [0.2 1]
+    - `e10m.scen(1).test_pattern.left_factor`: <absent> -> [0.75 1.05]
+    - `e10m.scen(1).test_pattern.patch_sd`: <absent> -> [0.15 0.45]
+    - `e10m.scen(1).test_pattern.eeli_grad`: <absent> -> [0.2 0.8]
+    - `e10m.scen(1).test_pattern.lung_c_jit`: <absent> -> 0.03
+    - `e10m.scen(1).test_pattern.lung_r_jit`: <absent> -> 0.1
+    - `e10m.scen(2).name`: <absent> -> mis_pattern
+    - `e10m.scen(2).test_m_range`: <absent> -> [-0.1 0.1]
+    - `e10m.scen(2).test_rot_range`: <absent> -> [-15 15]
+    - `e10m.scen(2).test_pattern.vd_grad`: <absent> -> [0 1.2]
+    - `e10m.scen(2).test_pattern.left_factor`: <absent> -> [0.6 1.1]
+    - `e10m.scen(2).test_pattern.patch_sd`: <absent> -> [0.1 0.6]
+    - `e10m.scen(2).test_pattern.eeli_grad`: <absent> -> [0 1]
+    - `e10m.scen(2).test_pattern.lung_c_jit`: <absent> -> 0.05
+    - `e10m.scen(2).test_pattern.lung_r_jit`: <absent> -> 0.15
+    - `e10m.scen(3).name`: <absent> -> mis_both
+    - `e10m.scen(3).test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10m.scen(3).test_rot_range`: <absent> -> [-25 25]
+    - `e10m.scen(3).test_pattern.vd_grad`: <absent> -> [0 1.2]
+    - `e10m.scen(3).test_pattern.left_factor`: <absent> -> [0.6 1.1]
+    - `e10m.scen(3).test_pattern.patch_sd`: <absent> -> [0.1 0.6]
+    - `e10m.scen(3).test_pattern.eeli_grad`: <absent> -> [0 1]
+    - `e10m.scen(3).test_pattern.lung_c_jit`: <absent> -> 0.05
+    - `e10m.scen(3).test_pattern.lung_r_jit`: <absent> -> 0.15
+    - `e12.datasets`: <absent> -> {gh_pleural_cavity, dargaville_icm2010}
+    - `e12.method`: <absent> -> GN_noser@1
+    - `e12.n_ens`: <absent> -> 100
+    - `e12.ens_seed`: <absent> -> 71
+    - `e12.diff(1).index`: <absent> -> GI
+    - `e12.diff(1).field`: <absent> -> patch_sd
+    - `e12.diff(1).values`: <absent> -> [0.1 0.2 0.45 0.6]
+    - `e12.diff(2).index`: <absent> -> CoV
+    - `e12.diff(2).field`: <absent> -> vd_grad
+    - `e12.diff(2).values`: <absent> -> [0 0.3 0.9 1.2]
+    - `e12.diff(3).index`: <absent> -> RL
+    - `e12.diff(3).field`: <absent> -> left_factor
+    - `e12.diff(3).values`: <absent> -> [0.6 0.75 1.05 1.2]
+    - `e12.splits`: <absent> -> {halves, oddeven}
+    - `e12.skip_frac`: <absent> -> 0.1
+    - `e12.min_breaths`: <absent> -> 3
+    - `e12.n_boot`: <absent> -> 2000
+    - `e12.boot_seed`: <absent> -> 121
+    - `e12.expect.GI`: <absent> -> NaN
+    - `e12.expect.CoV`: <absent> -> NaN
+    - `e12.expect.RL`: <absent> -> -1
+    - `a3.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `a3.n_cal`: <absent> -> 200
+    - `a3.cal_seed`: <absent> -> 131
+    - `a3.n_prior_rep`: <absent> -> 10
+    - `a3.n_boot`: <absent> -> 2000
+    - `a3.boot_seed`: <absent> -> 105
+    - `a4.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `a4.n_draws`: <absent> -> 10
+    - `a4.n_rep`: <absent> -> 4
+    - `a4.n_mc_list`: <absent> -> [60 1000]
+    - `a4.seed`: <absent> -> 141
+- Key metrics:
+    - index_order = GI,CoV,RL,dEELI_rel
+    - primary_name = mean_cov_prior_shift
+    - primary_value = 0.963125
+    - GN_laplace_0_3.cov_res = [0.959375 0.975 0.953125 0.98125]
+    - GN_laplace_0_3.cov_true = [0 0.425 0.284375 0.19375]
+    - GN_laplace_0_3.sd_ratio = [0.831718 0.834077 0.911434 0.860192]
+    - GN_laplace_0_3.max_abs_bias = [0.265503 2.80634 0.052965 0.039724]
+    - GN_laplace_0_3.mean_bias_resol = [0.25713 0.278847 0.00304965 2.22045e-16]
+    - GN_laplace_0_3.mean_bias_model = [-0.0329019 -1.50832 -0.0280404 -0.0353609]
+    - GN_laplace_0_3.cov_blur = [0.29375 0.303125 0.253125 0.19375]
+    - GN_laplace_0_3.cov_res_bc = [0.871875 0.884375 0.878125 0.91875]
+    - GN_laplace_0_3.cov_true_bc = [0 0.41875 0.28125 0.23125]
+    - GN_laplace_0_3.cov_blur_bc = [0.265625 0.315625 0.271875 0.23125]
+    - GN_laplace_0_3.sd_model = [0.0290956 1.0456 0.0655497 0.0326469]
+    - GN_laplace_0_3.sd_model_nom = [0.0507598 0.827634 0.0404097 0.00420827]
+    - GN_laplace_0_3.sd_model_rms = [0.0290956 1.0456 0.0655497 0.0326469]
+    - GN_laplace_0_3.sd_model_q95 = [0.0315664 0.883478 0.0624567 0.019818]
+    - GN_laplace_0_3.cov_true_mod = [0 0.853125 1 1]
+    - GN_laplace_0_3.cov_blur_mod = [0.7625 0.8 1 1]
+    - GN_laplace_0_3.cov_prior_mod = [0.92 0.9625 0.9275 1]
+    - GN_laplace_0_3.cov_prior_rms = [0.92 0.9625 0.9275 1]
+    - GN_laplace_0_3.cov_prior_q95 = [0.9525 0.875 0.925 0.8675]
+    - GN_laplace_0_3.cov_prior_noise = [0.22 0.4125 0.0925 0.1625]
+    - GN_laplace_0_3.cov_prior_shift = [0.955 0.98 0.9275 0.975]
+    - GN_laplace_0_3.hw_prior_noise = [0.0129407 0.893015 0.0205797 0.0234959]
+    - GN_laplace_0_3.hw_prior_mod = [0.0585623 2.24078 0.130166 0.0682284]
+    - GN_laplace_0_3.hw_prior_shift = [0.0434299 1.71889 0.0812941 0.0243686]
+    - GN_laplace_0_3.b_mod = [-0.0201515 -0.736645 -0.0520204 -0.0324843]
+    - GN_laplace_0_3.sd_err = [0.0210931 0.745792 0.0400838 0.00327083]
+    - GN_laplace_0_3.cov_true_shift = [0 0.88125 0.9875 0.984375]
+    - GN_laplace_0_3.cov_blur_shift = [0.86875 0.84375 1 0.984375]
+    - GN_laplace_0_3.cov_prior_draw_min = [0 0.7 0 1]
+    - GN_laplace_0_3.kappa = [18.0757 1.41602 2.77054 2.19302]
+    - GN_laplace_0_3.cov_test_raw = [0 0.291667 0.375 0.208333]
+    - GN_laplace_0_3.cov_test_cal = [0.729167 0.45 0.920833 0.958333]
+    - GN_laplace_0_3.fail_frac = 0
+    - GN_laplace_0_3.psf_pe_mean_p95 = [0.0292046 0.0652524]
+    - GN_laplace_0_3.psf_radius_mean_p95 = [0.0562228 0.0845549]
+    - GN_laplace_0_3.psf_sigma = 0.0477513
+    - GN_laplace_1.cov_res = [0.940625 0.959375 0.9125 0.934375]
+    - GN_laplace_1.cov_true = [0 0.115625 0.240625 0]
+    - GN_laplace_1.sd_ratio = [0.90913 0.922548 0.968824 0.93696]
+    - GN_laplace_1.max_abs_bias = [0.312458 2.41519 0.0537464 0.038458]
+    - GN_laplace_1.mean_bias_resol = [0.264916 0.304072 0.00259557 3.60822e-16]
+    - GN_laplace_1.mean_bias_model = [0.015144 1.55265 -0.00157786 -0.0337499]
+    - GN_laplace_1.cov_blur = [0.2875 0.13125 0.171875 0]
+    - GN_laplace_1.cov_res_bc = [0.85 0.8625 0.8375 0.875]
+    - GN_laplace_1.cov_true_bc = [0 0.1 0.259375 0]
+    - GN_laplace_1.cov_blur_bc = [0.26875 0.140625 0.196875 0]
+    - GN_laplace_1.sd_model = [0.0289836 2.29508 0.0414282 0.0313058]
+    - GN_laplace_1.sd_model_nom = [0.0281892 0.519424 0.0335698 0.00366766]
+    - GN_laplace_1.sd_model_rms = [0.0289836 2.29508 0.0414282 0.0313058]
+    - GN_laplace_1.sd_model_q95 = [0.0239919 1.47816 0.0408942 0.0188434]
+    - GN_laplace_1.cov_true_mod = [0 1 1 1]
+    - GN_laplace_1.cov_blur_mod = [1 1 1 1]
+    - GN_laplace_1.cov_prior_mod = [0.9925 1 0.915 1]
+    - GN_laplace_1.cov_prior_rms = [0.9925 1 0.915 1]
+    - GN_laplace_1.cov_prior_q95 = [0.9575 0.945 0.915 0.915]
+    - GN_laplace_1.cov_prior_noise = [0.1825 0.0075 0.075 0]
+    - GN_laplace_1.cov_prior_shift = [0.9475 0.95 0.9125 0.9875]
+    - GN_laplace_1.hw_prior_noise = [0.0106508 0.543367 0.0103635 0.00986971]
+    - GN_laplace_1.hw_prior_mod = [0.0579034 4.53189 0.0818742 0.0621595]
+    - GN_laplace_1.hw_prior_shift = [0.0526002 1.13178 0.0655291 0.0117592]
+    - GN_laplace_1.b_mod = [-0.0126254 2.23942 -0.0252601 -0.031139]
+    - GN_laplace_1.sd_err = [0.0262206 0.504946 0.0330018 0.00324333]
+    - GN_laplace_1.cov_true_shift = [0 0.834375 0.796875 0.971875]
+    - GN_laplace_1.cov_blur_shift = [0.771875 0.796875 0.81875 0.971875]
+    - GN_laplace_1.cov_prior_draw_min = [0.7 1 0 1]
+    - GN_laplace_1.kappa = [22.4607 6.42987 2.47572 4.17593]
+    - GN_laplace_1.cov_test_raw = [0 0.154167 0.2875 0]
+    - GN_laplace_1.cov_test_cal = [0.691667 1 0.5625 0.925]
+    - GN_laplace_1.fail_frac = 0
+    - GN_laplace_1.psf_pe_mean_p95 = [0.0309395 0.0665131]
+    - GN_laplace_1.psf_radius_mean_p95 = [0.0594746 0.0949454]
+    - GN_laplace_1.psf_sigma = 0.050513
+    - GN_noser_0_3.cov_res = [0.946875 0.95625 0.921875 0.896875]
+    - GN_noser_0_3.cov_true = [0 0.053125 0.171875 0]
+    - GN_noser_0_3.sd_ratio = [0.937287 0.915334 0.943223 0.927359]
+    - GN_noser_0_3.max_abs_bias = [0.331593 2.13128 0.0564065 0.0366228]
+    - GN_noser_0_3.mean_bias_resol = [0.261871 0.291127 0.0029921 4.996e-16]
+    - GN_noser_0_3.mean_bias_model = [0.0255826 1.45392 -0.0034796 -0.0315717]
+    - GN_noser_0_3.cov_blur = [0.35 0.10625 0.134375 0]
+    - GN_noser_0_3.cov_res_bc = [0.84375 0.86875 0.85625 0.840625]
+    - GN_noser_0_3.cov_true_bc = [0 0.071875 0.159375 0]
+    - GN_noser_0_3.cov_blur_bc = [0.321875 0.103125 0.1125 0]
+    - GN_noser_0_3.sd_model = [0.0316965 2.03919 0.0339801 0.0310043]
+    - GN_noser_0_3.sd_model_nom = [0.0331856 0.583105 0.0280071 0.00310204]
+    - GN_noser_0_3.sd_model_rms = [0.0316965 2.03919 0.0339801 0.0310043]
+    - GN_noser_0_3.sd_model_q95 = [0.0307365 1.36072 0.0385168 0.0181717]
+    - GN_noser_0_3.cov_true_mod = [0 1 1 1]
+    - GN_noser_0_3.cov_blur_mod = [0.871875 1 1 1]
+    - GN_noser_0_3.cov_prior_mod = [0.985 1 0.915 1]
+    - GN_noser_0_3.cov_prior_rms = [0.985 1 0.915 1]
+    - GN_noser_0_3.cov_prior_q95 = [0.9825 0.8675 0.925 0.935]
+    - GN_noser_0_3.cov_prior_noise = [0.3225 0.025 0.1325 0]
+    - GN_noser_0_3.cov_prior_shift = [0.96 0.9725 0.9125 0.98]
+    - GN_noser_0_3.hw_prior_noise = [0.0108547 0.393225 0.0102442 0.00694635]
+    - GN_noser_0_3.hw_prior_mod = [0.0631625 4.01675 0.0674251 0.0611711]
+    - GN_noser_0_3.hw_prior_shift = [0.0627382 1.20099 0.0557495 0.00894304]
+    - GN_noser_0_3.b_mod = [-0.00487988 1.95646 -0.0195489 -0.0308737]
+    - GN_noser_0_3.sd_err = [0.0314764 0.57783 0.0279337 0.00285616]
+    - GN_noser_0_3.cov_true_shift = [0 0.91875 0.871875 0.98125]
+    - GN_noser_0_3.cov_blur_shift = [0.815625 0.884375 0.875 0.98125]
+    - GN_noser_0_3.cov_prior_draw_min = [0.7 1 0 1]
+    - GN_noser_0_3.kappa = [21.0536 7.79285 3.17093 5.60451]
+    - GN_noser_0_3.cov_test_raw = [0 0.0708333 0.229167 0]
+    - GN_noser_0_3.cov_test_cal = [0.4125 0.9875 0.7875 0.95]
+    - GN_noser_0_3.fail_frac = 0
+    - GN_noser_0_3.psf_pe_mean_p95 = [0.0390773 0.0785352]
+    - GN_noser_0_3.psf_radius_mean_p95 = [0.0622957 0.091613]
+    - GN_noser_0_3.psf_sigma = 0.0529091
+    - GN_noser_1.cov_res = [0.940625 0.96875 0.940625 0.890625]
+    - GN_noser_1.cov_true = [0 0 0.26875 0]
+    - GN_noser_1.sd_ratio = [0.897653 0.954534 0.908587 0.943836]
+    - GN_noser_1.max_abs_bias = [0.301231 2.47302 0.04057 0.0356446]
+    - GN_noser_1.mean_bias_resol = [0.266964 0.330272 0.00173799 3.05311e-16]
+    - GN_noser_1.mean_bias_model = [0.0123142 1.3248 0.0131193 -0.0311342]
+    - GN_noser_1.cov_blur = [0.1875 0.009375 0.246875 0]
+    - GN_noser_1.cov_res_bc = [0.828125 0.83125 0.85625 0.846875]
+    - GN_noser_1.cov_true_bc = [0 0 0.2625 0]
+    - GN_noser_1.cov_blur_bc = [0.16875 0.015625 0.240625 0]
+    - GN_noser_1.sd_model = [0.0174481 1.30791 0.0102704 0.0304614]
+    - GN_noser_1.sd_model_nom = [0.0199697 0.812827 0.0110862 0.00320877]
+    - GN_noser_1.sd_model_rms = [0.0174481 1.30791 0.0102704 0.0304614]
+    - GN_noser_1.sd_model_q95 = [0.0178967 1.25688 0.0105558 0.0179844]
+    - GN_noser_1.cov_true_mod = [0 0.99375 0.63125 1]
+    - GN_noser_1.cov_blur_mod = [0.91875 1 0.65625 1]
+    - GN_noser_1.cov_prior_mod = [0.94 1 0.945 1]
+    - GN_noser_1.cov_prior_rms = [0.94 1 0.945 1]
+    - GN_noser_1.cov_prior_q95 = [0.9475 0.9975 0.95 0.96]
+    - GN_noser_1.cov_prior_noise = [0.2575 0.0275 0.3075 0]
+    - GN_noser_1.cov_prior_shift = [0.965 1 0.945 0.99]
+    - GN_noser_1.hw_prior_noise = [0.0063988 0.157587 0.00464796 0.00628221]
+    - GN_noser_1.hw_prior_mod = [0.0348051 2.56845 0.0206726 0.0600392]
+    - GN_noser_1.hw_prior_shift = [0.0343757 1.48627 0.0204344 0.00862843]
+    - GN_noser_1.b_mod = [0.00327131 1.07142 0.00189143 -0.0303145]
+    - GN_noser_1.sd_err = [0.0172251 0.753899 0.0101455 0.0030027]
+    - GN_noser_1.cov_true_shift = [0 0.984375 0.65625 0.984375]
+    - GN_noser_1.cov_blur_shift = [0.971875 1 0.690625 0.984375]
+    - GN_noser_1.cov_prior_draw_min = [0 1 0 1]
+    - GN_noser_1.kappa = [57.2551 11.8271 1.53253 6.34291]
+    - GN_noser_1.cov_test_raw = [0 0 0.0958333 0]
+    - GN_noser_1.cov_test_cal = [0.945833 0.65 0.141667 0.954167]
+    - GN_noser_1.fail_frac = 0
+    - GN_noser_1.psf_pe_mean_p95 = [0.0433121 0.0800141]
+    - GN_noser_1.psf_radius_mean_p95 = [0.0689359 0.105786]
+    - GN_noser_1.psf_sigma = 0.0585488
+    - GN_tikhonov_1.cov_res = [0.921875 0.928125 0.928125 0.884375]
+    - GN_tikhonov_1.cov_true = [0 0 0.24375 0]
+    - GN_tikhonov_1.sd_ratio = [0.941902 1.00484 0.993267 0.94209]
+    - GN_tikhonov_1.max_abs_bias = [0.294246 2.39229 0.0285499 0.0356914]
+    - GN_tikhonov_1.mean_bias_resol = [0.264986 0.303961 0.00259421 1.66533e-16]
+    - GN_tikhonov_1.mean_bias_model = [0.00191978 1.40759 0.00317617 -0.030971]
+    - GN_tikhonov_1.cov_blur = [0.2 0 0.19375 0]
+    - GN_tikhonov_1.cov_res_bc = [0.80625 0.796875 0.846875 0.840625]
+    - GN_tikhonov_1.cov_true_bc = [0 0 0.246875 0]
+    - GN_tikhonov_1.cov_blur_bc = [0.203125 0 0.19375 0]
+    - GN_tikhonov_1.sd_model = [0.0298477 1.25013 0.012875 0.0306316]
+    - GN_tikhonov_1.sd_model_nom = [0.0252811 0.740985 0.0142718 0.00322749]
+    - GN_tikhonov_1.sd_model_rms = [0.0298477 1.25013 0.012875 0.0306316]
+    - GN_tikhonov_1.sd_model_q95 = [0.0245959 1.13283 0.0112569 0.0182504]
+    - GN_tikhonov_1.cov_true_mod = [0 0.96875 0.9 1]
+    - GN_tikhonov_1.cov_blur_mod = [1 1 0.9375 1]
+    - GN_tikhonov_1.cov_prior_mod = [1 1 0.9475 1]
+    - GN_tikhonov_1.cov_prior_rms = [1 1 0.9475 1]
+    - GN_tikhonov_1.cov_prior_q95 = [0.995 0.9925 0.8625 0.97]
+    - GN_tikhonov_1.cov_prior_noise = [0.0625 0.025 0.1325 0]
+    - GN_tikhonov_1.cov_prior_shift = [0.94 1 0.97 0.9925]
+    - GN_tikhonov_1.hw_prior_noise = [0.00683089 0.18382 0.00496656 0.00621836]
+    - GN_tikhonov_1.hw_prior_mod = [0.0589065 2.45734 0.025734 0.0603648]
+    - GN_tikhonov_1.hw_prior_shift = [0.0429044 1.37733 0.0254574 0.008582]
+    - GN_tikhonov_1.b_mod = [-0.0207068 1.04065 -0.00230369 -0.0304857]
+    - GN_tikhonov_1.sd_err = [0.0216052 0.696234 0.0127311 0.00300131]
+    - GN_tikhonov_1.cov_true_shift = [0 0.946875 0.88125 0.9875]
+    - GN_tikhonov_1.cov_blur_shift = [0.71875 1 0.9 0.9875]
+    - GN_tikhonov_1.cov_prior_draw_min = [1 1 0.4 1]
+    - GN_tikhonov_1.kappa = [50.154 10.2702 2.40337 6.18596]
+    - GN_tikhonov_1.cov_test_raw = [0 0 0.220833 0]
+    - GN_tikhonov_1.cov_test_cal = [0.829167 0.8625 0.520833 0.945833]
+    - GN_tikhonov_1.fail_frac = 0
+    - GN_tikhonov_1.psf_pe_mean_p95 = [0.0465177 0.08864]
+    - GN_tikhonov_1.psf_radius_mean_p95 = [0.0594285 0.104306]
+    - GN_tikhonov_1.psf_sigma = 0.0504739
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261202_113454_rev_lam_real_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_122345_rev_greit2d_rec | E1_sim_coverage | OK
+- Started: 2026-12-02 12:23:45 | duration: 2058.7 s | seed: 1 | tag: rev_greit2d_rec
+- Hypothesis: dEELI_rel ensemble on the recording path: shift interval at nominal coverage; GI, CoV, RL identical to 20261122_125730_greit2d
+- Changes vs previous run (20261202_113454_rev_lam_real_rec): 1
+    - `recon.methods`: {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1} -> {GN_noser@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+- Key metrics:
+    - index_order = GI,CoV,RL,dEELI_rel
+    - primary_name = mean_cov_prior_shift
+    - primary_value = 0.976094
+    - GN_noser_1.cov_res = [0.928125 0.9625 0.946875 0.909375]
+    - GN_noser_1.cov_true = [0 0 0.246875 0]
+    - GN_noser_1.sd_ratio = [0.922558 0.918032 0.900216 0.998551]
+    - GN_noser_1.max_abs_bias = [0.301231 2.47302 0.04057 0.0356446]
+    - GN_noser_1.mean_bias_resol = [0.266964 0.330272 0.00173799 3.05311e-16]
+    - GN_noser_1.mean_bias_model = [0.0123142 1.3248 0.0131193 -0.0311342]
+    - GN_noser_1.cov_blur = [0.196875 0 0.259375 0]
+    - GN_noser_1.cov_res_bc = [0.825 0.871875 0.86875 0.8375]
+    - GN_noser_1.cov_true_bc = [0 0 0.24375 0]
+    - GN_noser_1.cov_blur_bc = [0.178125 0.003125 0.265625 0]
+    - GN_noser_1.sd_model = [0.0174481 1.30791 0.0102704 0.0304614]
+    - GN_noser_1.sd_model_nom = [0.0199697 0.812827 0.0110862 0.00320877]
+    - GN_noser_1.sd_model_rms = [0.0174481 1.30791 0.0102704 0.0304614]
+    - GN_noser_1.sd_model_q95 = [0.0178967 1.25688 0.0105558 0.0179844]
+    - GN_noser_1.cov_true_mod = [0 0.996875 0.63125 1]
+    - GN_noser_1.cov_blur_mod = [0.925 1 0.671875 1]
+    - GN_noser_1.cov_prior_mod = [0.9375 1 0.9525 1]
+    - GN_noser_1.cov_prior_rms = [0.9375 1 0.9525 1]
+    - GN_noser_1.cov_prior_q95 = [0.9525 0.9975 0.9525 0.965]
+    - GN_noser_1.cov_prior_noise = [0.275 0.02 0.33 0]
+    - GN_noser_1.cov_prior_shift = [0.9725 1 0.9425 1]
+    - GN_noser_1.hw_prior_noise = [0.00642222 0.159169 0.00458661 0.00619276]
+    - GN_noser_1.hw_prior_mod = [0.0348109 2.56855 0.0206586 0.0600301]
+    - GN_noser_1.hw_prior_shift = [0.0343814 1.48645 0.0204203 0.00856474]
+    - GN_noser_1.b_mod = [0.00327131 1.07142 0.00189143 -0.0303145]
+    - GN_noser_1.sd_err = [0.0172251 0.753899 0.0101455 0.0030027]
+    - GN_noser_1.cov_true_shift = [0 0.996875 0.671875 0.9875]
+    - GN_noser_1.cov_blur_shift = [0.975 1 0.70625 0.9875]
+    - GN_noser_1.cov_prior_draw_min = [0.2 1 0 1]
+    - GN_noser_1.kappa = [57.2788 11.8438 1.41427 6.30493]
+    - GN_noser_1.cov_test_raw = [0 0 0.104167 0]
+    - GN_noser_1.cov_test_cal = [0.925 0.658333 0.15 0.95]
+    - GN_noser_1.fail_frac = 0
+    - GN_noser_1.psf_pe_mean_p95 = [0.0433121 0.0800141]
+    - GN_noser_1.psf_radius_mean_p95 = [0.0689359 0.105786]
+    - GN_noser_1.psf_sigma = 0.0585488
+    - GREIT2D_0_01.cov_res = [0.940625 0.94375 0.94375 0.878125]
+    - GREIT2D_0_01.cov_true = [0 0 0.090625 0]
+    - GREIT2D_0_01.sd_ratio = [0.939045 0.957624 1.01187 0.998243]
+    - GREIT2D_0_01.max_abs_bias = [0.27648 2.88258 0.0411575 0.03652]
+    - GREIT2D_0_01.mean_bias_resol = [0.271065 0.283974 0.00209809 0]
+    - GREIT2D_0_01.mean_bias_model = [-0.00516677 1.79686 0.0161241 -0.0320601]
+    - GREIT2D_0_01.cov_blur = [0.3625 0 0.115625 0]
+    - GREIT2D_0_01.cov_res_bc = [0.84375 0.884375 0.84375 0.81875]
+    - GREIT2D_0_01.cov_true_bc = [0 0 0.084375 0]
+    - GREIT2D_0_01.cov_blur_bc = [0.359375 0 0.115625 0]
+    - GREIT2D_0_01.sd_model = [0.0120745 1.46837 0.0122166 0.0306847]
+    - GREIT2D_0_01.sd_model_nom = [0.0173599 0.94658 0.0116064 0.00339061]
+    - GREIT2D_0_01.sd_model_rms = [0.0120745 1.46837 0.0122166 0.0306847]
+    - GREIT2D_0_01.sd_model_q95 = [0.0108661 1.46766 0.0131516 0.0182583]
+    - GREIT2D_0_01.cov_true_mod = [0 0.91875 0.7375 1]
+    - GREIT2D_0_01.cov_blur_mod = [0.996875 0.996875 0.771875 1]
+    - GREIT2D_0_01.cov_prior_mod = [0.99 0.995 0.9225 1]
+    - GREIT2D_0_01.cov_prior_rms = [0.99 0.995 0.9225 1]
+    - GREIT2D_0_01.cov_prior_q95 = [0.9525 0.995 0.935 0.9525]
+    - GREIT2D_0_01.cov_prior_noise = [0.1425 0 0.2225 0]
+    - GREIT2D_0_01.cov_prior_shift = [0.9575 1 0.8925 0.9975]
+    - GREIT2D_0_01.hw_prior_noise = [0.00557891 0.158697 0.00381019 0.00732543]
+    - GREIT2D_0_01.hw_prior_mod = [0.0243309 2.88245 0.0242507 0.060593]
+    - GREIT2D_0_01.hw_prior_shift = [0.022034 1.84216 0.0230706 0.0094996]
+    - GREIT2D_0_01.b_mod = [-0.00537597 1.13499 0.00398556 -0.0305322]
+    - GREIT2D_0_01.sd_err = [0.0108662 0.936312 0.0116064 0.00307028]
+    - GREIT2D_0_01.cov_true_shift = [0 0.975 0.78125 0.984375]
+    - GREIT2D_0_01.cov_blur_shift = [1 1 0.815625 0.984375]
+    - GREIT2D_0_01.cov_prior_draw_min = [0.8 0.8 0 1]
+    - GREIT2D_0_01.kappa = [64.0503 10.2025 2.92903 5.54164]
+    - GREIT2D_0_01.cov_test_raw = [0 0 0 0]
+    - GREIT2D_0_01.cov_test_cal = [0.975 0.308333 0.145833 0.958333]
+    - GREIT2D_0_01.fail_frac = 0
+    - GREIT2D_0_01.psf_pe_mean_p95 = [0.0418312 0.0834419]
+    - GREIT2D_0_01.psf_radius_mean_p95 = [0.0739789 0.11695]
+    - GREIT2D_0_01.psf_sigma = 0.0628319
+    - GREIT2D_0_1.cov_res = [0.909375 0.928125 0.953125 0.90625]
+    - GREIT2D_0_1.cov_true = [0 0 0 0]
+    - GREIT2D_0_1.sd_ratio = [0.937142 0.960809 0.967834 1.00263]
+    - GREIT2D_0_1.max_abs_bias = [0.283621 3.02543 0.0446742 0.0349374]
+    - GREIT2D_0_1.mean_bias_resol = [0.273987 0.317859 0.00177364 3.88578e-16]
+    - GREIT2D_0_1.mean_bias_model = [-0.00229121 1.94972 0.0254544 -0.0300913]
+    - GREIT2D_0_1.cov_blur = [0.321875 0 0 0]
+    - GREIT2D_0_1.cov_res_bc = [0.8 0.86875 0.865625 0.821875]
+    - GREIT2D_0_1.cov_true_bc = [0 0 0 0]
+    - GREIT2D_0_1.cov_blur_bc = [0.3 0 0 0]
+    - GREIT2D_0_1.sd_model = [0.0229092 1.80472 0.0151892 0.0291946]
+    - GREIT2D_0_1.sd_model_nom = [0.0160234 0.895635 0.010478 0.00332469]
+    - GREIT2D_0_1.sd_model_rms = [0.0229092 1.80472 0.0151892 0.0291946]
+    - GREIT2D_0_1.sd_model_q95 = [0.0177192 1.645 0.0166504 0.0175058]
+    - GREIT2D_0_1.cov_true_mod = [0 1 0.615625 1]
+    - GREIT2D_0_1.cov_blur_mod = [1 1 0.621875 1]
+    - GREIT2D_0_1.cov_prior_mod = [1 1 0.9475 1]
+    - GREIT2D_0_1.cov_prior_rms = [1 1 0.9475 1]
+    - GREIT2D_0_1.cov_prior_q95 = [0.9325 1 0.9575 0.975]
+    - GREIT2D_0_1.cov_prior_noise = [0.035 0 0.205 0]
+    - GREIT2D_0_1.cov_prior_shift = [0.9325 1 0.9525 0.9975]
+    - GREIT2D_0_1.hw_prior_noise = [0.00300662 0.110357 0.00282714 0.00603336]
+    - GREIT2D_0_1.hw_prior_mod = [0.0450061 3.53895 0.029907 0.0575438]
+    - GREIT2D_0_1.hw_prior_shift = [0.0314325 1.71048 0.0207478 0.00863988]
+    - GREIT2D_0_1.b_mod = [-0.0165118 1.5831 0.0110398 -0.0290269]
+    - GREIT2D_0_1.sd_err = [0.0159606 0.870841 0.010485 0.00314044]
+    - GREIT2D_0_1.cov_true_shift = [0 1 0.621875 0.99375]
+    - GREIT2D_0_1.cov_blur_shift = [1 1 0.6375 0.99375]
+    - GREIT2D_0_1.cov_prior_draw_min = [1 1 0 1]
+    - GREIT2D_0_1.kappa = [108.094 19.3609 5.99498 6.32508]
+    - GREIT2D_0_1.cov_test_raw = [0 0 0 0]
+    - GREIT2D_0_1.cov_test_cal = [0.908333 0.520833 0.0291667 0.958333]
+    - GREIT2D_0_1.fail_frac = 0
+    - GREIT2D_0_1.psf_pe_mean_p95 = [0.0457581 0.089187]
+    - GREIT2D_0_1.psf_radius_mean_p95 = [0.0788022 0.135426]
+    - GREIT2D_0_1.psf_sigma = 0.0669284
+    - GREIT2D_1.cov_res = [0.9125 0.91875 0.95 0.896875]
+    - GREIT2D_1.cov_true = [0 0 0 0]
+    - GREIT2D_1.sd_ratio = [0.931525 0.965362 0.929242 0.973917]
+    - GREIT2D_1.max_abs_bias = [0.293162 6.55953 0.101235 0.0307996]
+    - GREIT2D_1.mean_bias_resol = [0.276028 0.362539 0.00206545 -1.66533e-16]
+    - GREIT2D_1.mean_bias_model = [0.00514642 4.9801 0.0602103 -0.0272965]
+    - GREIT2D_1.cov_blur = [0.140625 0 0 0]
+    - GREIT2D_1.cov_res_bc = [0.796875 0.86875 0.8875 0.840625]
+    - GREIT2D_1.cov_true_bc = [0 0 0 0]
+    - GREIT2D_1.cov_blur_bc = [0.128125 0 0 0]
+    - GREIT2D_1.sd_model = [0.0147619 4.21909 0.0485592 0.0262336]
+    - GREIT2D_1.sd_model_nom = [0.0193143 1.38655 0.0405212 0.00351837]
+    - GREIT2D_1.sd_model_rms = [0.0147619 4.21909 0.0485592 0.0262336]
+    - GREIT2D_1.sd_model_q95 = [0.0169683 3.46591 0.051409 0.0162522]
+    - GREIT2D_1.cov_true_mod = [0 1 0.76875 1]
+    - GREIT2D_1.cov_blur_mod = [1 1 0.846875 1]
+    - GREIT2D_1.cov_prior_mod = [0.975 1 0.9975 1]
+    - GREIT2D_1.cov_prior_rms = [0.975 1 0.9975 1]
+    - GREIT2D_1.cov_prior_q95 = [0.975 1 1 0.9775]
+    - GREIT2D_1.cov_prior_noise = [0.115 0 0.0525 0]
+    - GREIT2D_1.cov_prior_shift = [0.975 1 1 0.9975]
+    - GREIT2D_1.hw_prior_noise = [0.00212262 0.0987688 0.00255607 0.0051259]
+    - GREIT2D_1.hw_prior_mod = [0.0290129 8.26989 0.0952099 0.0516776]
+    - GREIT2D_1.hw_prior_shift = [0.0286837 2.73188 0.0798037 0.00843578]
+    - GREIT2D_1.b_mod = [-0.00265968 3.98497 0.026804 -0.026014]
+    - GREIT2D_1.sd_err = [0.0145935 1.39289 0.0406952 0.00340446]
+    - GREIT2D_1.cov_true_shift = [0 1 1 0.984375]
+    - GREIT2D_1.cov_blur_shift = [1 1 1 0.984375]
+    - GREIT2D_1.cov_prior_draw_min = [0 1 0.9 1]
+    - GREIT2D_1.kappa = [181.679 53.7558 12.3691 6.54968]
+    - GREIT2D_1.cov_test_raw = [0 0 0 0]
+    - GREIT2D_1.cov_test_cal = [0.925 0.5625 0.1 0.8625]
+    - GREIT2D_1.fail_frac = 0
+    - GREIT2D_1.psf_pe_mean_p95 = [0.0527948 0.0951161]
+    - GREIT2D_1.psf_radius_mean_p95 = [0.083744 0.150639]
+    - GREIT2D_1.psf_sigma = 0.0711256
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261202_122345_rev_greit2d_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_125805_rev_m1_rec | A1_cluster_ci | OK
+- Started: 2026-12-02 12:58:05 | duration: 17.2 s | seed: 1 | tag: rev_m1_rec
+- Hypothesis: cluster CIs of the E1 coverages with the matched dEELI_rel term
+- Changes vs previous run (20261124_131709_rev_m1_costa): 13
+    - `a1.e1_dirs`: {D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261121_190300_lam_real, D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261122_125730_greit2d} -> {D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261202_113454_rev_lam_real_rec, D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261202_122345_rev_greit2d_rec}
+    - `e10.case_seed`: <absent> -> 7001
+    - `a3.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `a3.n_cal`: <absent> -> 200
+    - `a3.cal_seed`: <absent> -> 131
+    - `a3.n_prior_rep`: <absent> -> 10
+    - `a3.n_boot`: <absent> -> 2000
+    - `a3.boot_seed`: <absent> -> 105
+    - `a4.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `a4.n_draws`: <absent> -> 10
+    - `a4.n_rep`: <absent> -> 4
+    - `a4.n_mc_list`: <absent> -> [60 1000]
+    - `a4.seed`: <absent> -> 141
+- Key metrics:
+    - primary_name = median_deff_E1_shift
+    - primary_value = 3.0036
+    - n_shift_ci_excludes_095 = 15
+- Folder: D:\Nhut\EIT_IdxUQ\runs\A1_cluster_ci\20261202_125805_rev_m1_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_125822_rev_pattern_rec | E10_sim_pattern | OK
+- Started: 2026-12-02 12:58:22 | duration: 5385.4 s | seed: 1 | tag: rev_pattern_rec
+- Hypothesis: new ensemble (dEELI_rel on the recording path), Eq. (5) with (s_res/k)^2
+- Changes vs previous run (20261127_172319_rev_mis_both_cs): 9
+    - `e10.test_m_range`: [-0.15 0.15] -> <absent>
+    - `e10.test_rot_range`: [-25 25] -> <absent>
+    - `e10.test_pattern.vd_grad`: [0 1.2] -> <absent>
+    - `e10.test_pattern.left_factor`: [0.6 1.1] -> <absent>
+    - `e10.test_pattern.patch_sd`: [0.1 0.6] -> <absent>
+    - `e10.test_pattern.eeli_grad`: [0 1] -> <absent>
+    - `e10.test_pattern.lung_c_jit`: 0.05 -> <absent>
+    - `e10.test_pattern.lung_r_jit`: 0.15 -> <absent>
+    - `e10.ens_from`: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern -> 
+- Key metrics:
+    - primary_name = mean_cov_shiftP
+    - primary_value = 0.933672
+    - mean_cov_shiftF = 0.8375
+    - mean_cov_cal = 0.924766
+    - mean_cov_ddiff = 0.993437
+    - mean_cov_dnoise = 0.835
+    - frac_test_in_prior = 1
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_125822_rev_pattern_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_142808_rev_mis_geom_rec | E10_sim_pattern | OK
+- Started: 2026-12-02 14:28:08 | duration: 3512.1 s | seed: 1 | tag: rev_mis_geom_rec
+- Hypothesis: mis_geom with the matched dEELI_rel term
+- Changes vs previous run (20261202_125822_rev_pattern_rec): 9
+    - `e10.ens_from`:  -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_125822_rev_pattern_rec
+    - `e10.test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10.test_rot_range`: <absent> -> [-25 25]
+    - `e10.test_pattern.vd_grad`: <absent> -> [0.2 1]
+    - `e10.test_pattern.left_factor`: <absent> -> [0.75 1.05]
+    - `e10.test_pattern.patch_sd`: <absent> -> [0.15 0.45]
+    - `e10.test_pattern.eeli_grad`: <absent> -> [0.2 0.8]
+    - `e10.test_pattern.lung_c_jit`: <absent> -> 0.03
+    - `e10.test_pattern.lung_r_jit`: <absent> -> 0.1
+- Key metrics:
+    - primary_name = mean_cov_shiftP
+    - primary_value = 0.868828
+    - mean_cov_shiftF = 0.745234
+    - mean_cov_cal = 0.872422
+    - mean_cov_ddiff = 0.989375
+    - mean_cov_dnoise = 0.833333
+    - frac_test_in_prior = 0.4
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_142808_rev_mis_geom_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_152640_rev_mis_pattern_rec | E10_sim_pattern | OK
+- Started: 2026-12-02 15:26:40 | duration: 3489.6 s | seed: 1 | tag: rev_mis_pattern_rec
+- Hypothesis: mis_pattern with the matched dEELI_rel term
+- Changes vs previous run (20261202_142808_rev_mis_geom_rec): 8
+    - `e10.test_m_range`: [-0.15 0.15] -> [-0.1 0.1]
+    - `e10.test_rot_range`: [-25 25] -> [-15 15]
+    - `e10.test_pattern.vd_grad`: [0.2 1] -> [0 1.2]
+    - `e10.test_pattern.left_factor`: [0.75 1.05] -> [0.6 1.1]
+    - `e10.test_pattern.patch_sd`: [0.15 0.45] -> [0.1 0.6]
+    - `e10.test_pattern.eeli_grad`: [0.2 0.8] -> [0 1]
+    - `e10.test_pattern.lung_c_jit`: 0.03 -> 0.05
+    - `e10.test_pattern.lung_r_jit`: 0.1 -> 0.15
+- Key metrics:
+    - primary_name = mean_cov_shiftP
+    - primary_value = 0.881094
+    - mean_cov_shiftF = 0.755469
+    - mean_cov_cal = 0.835859
+    - mean_cov_ddiff = 0.9925
+    - mean_cov_dnoise = 0.8375
+    - frac_test_in_prior = 0.05
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_152640_rev_mis_pattern_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_162450_rev_mis_both_rec | E10_sim_pattern | OK
+- Started: 2026-12-02 16:24:50 | duration: 3520.9 s | seed: 1 | tag: rev_mis_both_rec
+- Hypothesis: mis_both with the matched dEELI_rel term
+- Changes vs previous run (20261202_152640_rev_mis_pattern_rec): 2
+    - `e10.test_m_range`: [-0.1 0.1] -> [-0.15 0.15]
+    - `e10.test_rot_range`: [-15 15] -> [-25 25]
+- Key metrics:
+    - primary_name = mean_cov_shiftP
+    - primary_value = 0.791406
+    - mean_cov_shiftF = 0.655938
+    - mean_cov_cal = 0.799766
+    - mean_cov_ddiff = 0.986979
+    - mean_cov_dnoise = 0.830937
+    - frac_test_in_prior = 0.025
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_162450_rev_mis_both_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_172331_rev_baselines_rec | A3_baselines | OK
+- Started: 2026-12-02 17:23:31 | duration: 4912.8 s | seed: 1 | tag: rev_baselines_rec
+- Hypothesis: A3 on the new E10 terms: shiftP / modP / cal identical to E10
+- Changes vs previous run (20261127_202637_rev_baselines_misboth_cs): 9
+    - `e10.test_m_range`: [-0.15 0.15] -> <absent>
+    - `e10.test_rot_range`: [-25 25] -> <absent>
+    - `e10.test_pattern.vd_grad`: [0 1.2] -> <absent>
+    - `e10.test_pattern.left_factor`: [0.6 1.1] -> <absent>
+    - `e10.test_pattern.patch_sd`: [0.1 0.6] -> <absent>
+    - `e10.test_pattern.eeli_grad`: [0 1] -> <absent>
+    - `e10.test_pattern.lung_c_jit`: 0.05 -> <absent>
+    - `e10.test_pattern.lung_r_jit`: 0.15 -> <absent>
+    - `a3.ens_from`: D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261202_125822_rev_pattern_rec
+- Key metrics:
+    - cov_CoV_noise = 0.095
+    - cov_CoV_shiftP = 0.931563
+    - cov_CoV_modP = 0.927813
+    - cov_CoV_cal = 0.963438
+    - cov_CoV_aea_shift = 0.532813
+    - cov_CoV_aea_mod = 0.605625
+    - cov_CoV_quant = 0.965938
+    - cov_CoV_conf = 0.979688
+    - primary_name = mean_cov_CoV_conf
+    - primary_value = 0.979688
+- Folder: D:\Nhut\EIT_IdxUQ\runs\A3_baselines\20261202_172331_rev_baselines_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_184525_rev_baselines_misboth_rec | A3_baselines | OK
+- Started: 2026-12-02 18:45:25 | duration: 3916.6 s | seed: 1 | tag: rev_baselines_misboth_rec
+- Hypothesis: A3 on the new E10 terms: shiftP / modP / cal identical to E10
+- Changes vs previous run (20261202_172331_rev_baselines_rec): 8
+    - `e10.test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10.test_rot_range`: <absent> -> [-25 25]
+    - `e10.test_pattern.vd_grad`: <absent> -> [0 1.2]
+    - `e10.test_pattern.left_factor`: <absent> -> [0.6 1.1]
+    - `e10.test_pattern.patch_sd`: <absent> -> [0.1 0.6]
+    - `e10.test_pattern.eeli_grad`: <absent> -> [0 1]
+    - `e10.test_pattern.lung_c_jit`: <absent> -> 0.05
+    - `e10.test_pattern.lung_r_jit`: <absent> -> 0.15
+- Key metrics:
+    - cov_CoV_noise = 0.101875
+    - cov_CoV_shiftP = 0.760625
+    - cov_CoV_modP = 0.846562
+    - cov_CoV_cal = 0.790312
+    - cov_CoV_aea_shift = 0.531875
+    - cov_CoV_aea_mod = 0.53625
+    - cov_CoV_quant = 0.753125
+    - cov_CoV_conf = 0.846562
+    - primary_name = mean_cov_CoV_conf
+    - primary_value = 0.846562
+- Folder: D:\Nhut\EIT_IdxUQ\runs\A3_baselines\20261202_184525_rev_baselines_misboth_rec
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_195042_shift_diff_eq5 | E7_real_shift | OK
+- Started: 2026-12-02 19:50:42 | duration: 240.2 s | seed: 1 | tag: shift_diff_eq5
+- Hypothesis: Eq. (5) with (s_res/k)^2: CoV within-subject half-widths change by < 1%
+- Changes vs previous run (20261122_123948_shift_diff_raw): 132
+    - `recon.greit_ntrain`: <absent> -> 1500
+    - `recon.greit_rt`: <absent> -> 0.04
+    - `recon.greit_sigma`: <absent> -> 0.06
+    - `recon.greit_seed`: <absent> -> 5
+    - `e8.dataset`: <absent> -> dargaville_icm2010
+    - `e8.method`: <absent> -> GN_noser@1
+    - `e8.peep`: <absent> -> [25 20 15 10 5 0]
+    - `e8.dp`: <absent> -> 10
+    - `e8.fits`: <absent> -> {none, poly2}
+    - `e8.n_ens`: <absent> -> 60
+    - `e8.ens_seed`: <absent> -> 81
+    - `e8.n_boot`: <absent> -> 500
+    - `e8.block_len`: <absent> -> 3
+    - `e9.n_ens`: <absent> -> 60
+    - `e9.ens_seed`: <absent> -> 91
+    - `e9.amp_eeli`: <absent> -> [0.02 0.05 0.1 0.2 0.3 0.4 0.5 0.6]
+    - `e9.amp_tidal`: <absent> -> [0.01 0.02 0.05 0.1 0.2 0.3]
+    - `e10.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `e10.n_ens`: <absent> -> 100
+    - `e10.ens_seed`: <absent> -> 31
+    - `e10.ens_pat_seed`: <absent> -> 101
+    - `e10.n_contrast`: <absent> -> 4
+    - `e10.n_prior`: <absent> -> 40
+    - `e10.n_prior_rep`: <absent> -> 10
+    - `e10.prior_seed`: <absent> -> 57
+    - `e10.prior_pat_seed`: <absent> -> 103
+    - `e10.diff_indices`: <absent> -> {GI, CoV, RL}
+    - `e10.n_boot`: <absent> -> 2000
+    - `e10.boot_seed`: <absent> -> 105
+    - `e10.case_seed`: <absent> -> 7001
+    - `e10.pattern.vd_grad`: <absent> -> [0.2 1]
+    - `e10.pattern.left_factor`: <absent> -> [0.75 1.05]
+    - `e10.pattern.patch_sd`: <absent> -> [0.15 0.45]
+    - `e10.pattern.eeli_grad`: <absent> -> [0.2 0.8]
+    - `e10.pattern.lung_c_jit`: <absent> -> 0.03
+    - `e10.pattern.lung_r_jit`: <absent> -> 0.1
+    - `e10.contrast.d_vd_grad`: <absent> -> [-0.4 0.4]
+    - `e10.contrast.f_patch_sd`: <absent> -> [0.5 1.5]
+    - `e11.dataset`: <absent> -> dargaville_icm2010
+    - `e11.method`: <absent> -> GN_noser@1
+    - `e11.contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `e11.m_offset`: <absent> -> [0 -0.15 0.15]
+    - `e11.patterns`: <absent> -> {fixed, random}
+    - `e11.n_ens`: <absent> -> 100
+    - `e11.ens_seed`: <absent> -> 71
+    - `e11.pat_seed`: <absent> -> 111
+    - `e11.e7_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E7_real_shift\20261122_123948_shift_diff_raw
+    - `a1.e1_dirs`: <absent> -> {D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261121_190300_lam_real, D:\Nhut\EIT_IdxUQ\runs\E1_sim_coverage\20261122_125730_greit2d}
+    - `a1.e2_dirs`: <absent> -> {D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261121_193349_lam_real, D:\Nhut\EIT_IdxUQ\runs\E2_sim_costa\20261122_132315_greit2d}
+    - `a1.keep`: <absent> -> {^GN_, ^GREIT}
+    - `a1.e1_rep`: <absent> -> 10
+    - `a1.n_boot`: <absent> -> 4000
+    - `a1.boot_seed`: <absent> -> 107
+    - `a2.dataset`: <absent> -> dargaville_icm2010
+    - `a2.e11_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E11_real_contour\20261123_122345_rev_contour
+    - `a2.e7_dir`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E7_real_shift\20261122_123948_shift_diff_raw
+    - `a2.pools(1).name`: <absent> -> pig_fixed
+    - `a2.pools(1).contours`: <absent> -> {pig_23kg}
+    - `a2.pools(1).m_offset`: <absent> -> 0
+    - `a2.pools(1).patterns`: <absent> -> {fixed}
+    - `a2.pools(2).name`: <absent> -> pig_random
+    - `a2.pools(2).contours`: <absent> -> {pig_23kg}
+    - `a2.pools(2).m_offset`: <absent> -> 0
+    - `a2.pools(2).patterns`: <absent> -> {random}
+    - `a2.pools(3).name`: <absent> -> contour3
+    - `a2.pools(3).contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `a2.pools(3).m_offset`: <absent> -> 0
+    - `a2.pools(3).patterns`: <absent> -> {random}
+    - `a2.pools(4).name`: <absent> -> all9
+    - `a2.pools(4).contours`: <absent> -> {pig_23kg, neonate, adult_male}
+    - `a2.pools(4).m_offset`: <absent> -> [-0.15 0 0.15]
+    - `a2.pools(4).patterns`: <absent> -> {random}
+    - `e10m.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `e10m.scen(1).name`: <absent> -> mis_geom
+    - `e10m.scen(1).test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10m.scen(1).test_rot_range`: <absent> -> [-25 25]
+    - `e10m.scen(1).test_pattern.vd_grad`: <absent> -> [0.2 1]
+    - `e10m.scen(1).test_pattern.left_factor`: <absent> -> [0.75 1.05]
+    - `e10m.scen(1).test_pattern.patch_sd`: <absent> -> [0.15 0.45]
+    - `e10m.scen(1).test_pattern.eeli_grad`: <absent> -> [0.2 0.8]
+    - `e10m.scen(1).test_pattern.lung_c_jit`: <absent> -> 0.03
+    - `e10m.scen(1).test_pattern.lung_r_jit`: <absent> -> 0.1
+    - `e10m.scen(2).name`: <absent> -> mis_pattern
+    - `e10m.scen(2).test_m_range`: <absent> -> [-0.1 0.1]
+    - `e10m.scen(2).test_rot_range`: <absent> -> [-15 15]
+    - `e10m.scen(2).test_pattern.vd_grad`: <absent> -> [0 1.2]
+    - `e10m.scen(2).test_pattern.left_factor`: <absent> -> [0.6 1.1]
+    - `e10m.scen(2).test_pattern.patch_sd`: <absent> -> [0.1 0.6]
+    - `e10m.scen(2).test_pattern.eeli_grad`: <absent> -> [0 1]
+    - `e10m.scen(2).test_pattern.lung_c_jit`: <absent> -> 0.05
+    - `e10m.scen(2).test_pattern.lung_r_jit`: <absent> -> 0.15
+    - `e10m.scen(3).name`: <absent> -> mis_both
+    - `e10m.scen(3).test_m_range`: <absent> -> [-0.15 0.15]
+    - `e10m.scen(3).test_rot_range`: <absent> -> [-25 25]
+    - `e10m.scen(3).test_pattern.vd_grad`: <absent> -> [0 1.2]
+    - `e10m.scen(3).test_pattern.left_factor`: <absent> -> [0.6 1.1]
+    - `e10m.scen(3).test_pattern.patch_sd`: <absent> -> [0.1 0.6]
+    - `e10m.scen(3).test_pattern.eeli_grad`: <absent> -> [0 1]
+    - `e10m.scen(3).test_pattern.lung_c_jit`: <absent> -> 0.05
+    - `e10m.scen(3).test_pattern.lung_r_jit`: <absent> -> 0.15
+    - `e12.datasets`: <absent> -> {gh_pleural_cavity, dargaville_icm2010}
+    - `e12.method`: <absent> -> GN_noser@1
+    - `e12.n_ens`: <absent> -> 100
+    - `e12.ens_seed`: <absent> -> 71
+    - `e12.diff(1).index`: <absent> -> GI
+    - `e12.diff(1).field`: <absent> -> patch_sd
+    - `e12.diff(1).values`: <absent> -> [0.1 0.2 0.45 0.6]
+    - `e12.diff(2).index`: <absent> -> CoV
+    - `e12.diff(2).field`: <absent> -> vd_grad
+    - `e12.diff(2).values`: <absent> -> [0 0.3 0.9 1.2]
+    - `e12.diff(3).index`: <absent> -> RL
+    - `e12.diff(3).field`: <absent> -> left_factor
+    - `e12.diff(3).values`: <absent> -> [0.6 0.75 1.05 1.2]
+    - `e12.splits`: <absent> -> {halves, oddeven}
+    - `e12.skip_frac`: <absent> -> 0.1
+    - `e12.min_breaths`: <absent> -> 3
+    - `e12.n_boot`: <absent> -> 2000
+    - `e12.boot_seed`: <absent> -> 121
+    - `e12.expect.GI`: <absent> -> NaN
+    - `e12.expect.CoV`: <absent> -> NaN
+    - `e12.expect.RL`: <absent> -> -1
+    - `a3.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `a3.n_cal`: <absent> -> 200
+    - `a3.cal_seed`: <absent> -> 131
+    - `a3.n_prior_rep`: <absent> -> 10
+    - `a3.n_boot`: <absent> -> 2000
+    - `a3.boot_seed`: <absent> -> 105
+    - `a4.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `a4.n_draws`: <absent> -> 10
+    - `a4.n_rep`: <absent> -> 4
+    - `a4.n_mc_list`: <absent> -> [60 1000]
+    - `a4.seed`: <absent> -> 141
+- Key metrics:
+    - gh_pleural_cavity.b_mod = [0.0147291 2.70311 0.00105808]
+    - gh_pleural_cavity.sd_err = [0.0210331 1.83413 0.0231477]
+    - gh_pleural_cavity.frac_excl_noise = [1 1 0]
+    - gh_pleural_cavity.median_bias_over_hw_noise = [3.20726 20.0691 0.31587]
+    - gh_pleural_cavity.n_units = 1
+    - dargaville_icm2010.b_mod = [0.0147291 2.70311 0.00105808]
+    - dargaville_icm2010.sd_err = [0.0210331 1.83413 0.0231477]
+    - dargaville_icm2010.k_mean = [0.157119 1.18683]
+    - dargaville_icm2010.k_sd = [1.07775 0.137621]
+    - dargaville_icm2010.sd_res = [0.00359244 0.122587]
+    - dargaville_icm2010.frac_excl_noise = [0.26 0.76 0]
+    - dargaville_icm2010.median_bias_over_hw_noise = [0.713634 1.86608 0.0298757]
+    - dargaville_icm2010.n_units = 50
+    - primary_name = frac_units_noise_interval_excludes_shifted_point
+    - primary_value = 0.346405
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E7_real_shift\20261202_195042_shift_diff_eq5
+- Conclusion: _(fill in after looking at the figures)_
+
+## 20261202_195442_rev_known_change_eq5 | E12_real_known_change | OK
+- Started: 2026-12-02 19:54:42 | duration: 507.1 s | seed: 1 | tag: rev_known_change_eq5
+- Hypothesis: Eq. (5) with (s_res/k)^2: counts of excluded zero unchanged
+- Changes vs previous run (20261124_131725_rev_known_change_n2): 12
+    - `e10.case_seed`: <absent> -> 7001
+    - `a3.ens_from`: <absent> -> D:\Nhut\EIT_IdxUQ\runs\E10_sim_pattern\20261123_124001_rev_pattern
+    - `a3.n_cal`: <absent> -> 200
+    - `a3.cal_seed`: <absent> -> 131
+    - `a3.n_prior_rep`: <absent> -> 10
+    - `a3.n_boot`: <absent> -> 2000
+    - `a3.boot_seed`: <absent> -> 105
+    - `a4.methods`: <absent> -> {GN_laplace@0.3, GN_laplace@1, GN_noser@0.3, GN_noser@1, GN_tikhonov@1, GREIT2D@0.01, GREIT2D@0.1, GREIT2D@1}
+    - `a4.n_draws`: <absent> -> 10
+    - `a4.n_rep`: <absent> -> 4
+    - `a4.n_mc_list`: <absent> -> [60 1000]
+    - `a4.seed`: <absent> -> 141
+- Key metrics:
+    - gh_pleural_cavity.cov_halves_noise = [0.636364 0.454545 0.545455]
+    - gh_pleural_cavity.cov_halves_breath = [0.727273 0.818182 0.818182]
+    - gh_pleural_cavity.cov_halves_abs = [1 1 1]
+    - gh_pleural_cavity.cov_halves_diff = [1 0.454545 0.727273]
+    - gh_pleural_cavity.cov_halves_diffb = [1 0.818182 0.909091]
+    - gh_pleural_cavity.cov_oddeven_noise = [0.636364 0.636364 0.727273]
+    - gh_pleural_cavity.cov_oddeven_breath = [0.818182 0.909091 0.909091]
+    - gh_pleural_cavity.cov_oddeven_abs = [1 0.909091 1]
+    - gh_pleural_cavity.cov_oddeven_diff = [1 0.636364 0.727273]
+    - gh_pleural_cavity.cov_oddeven_diffb = [1 0.909091 0.909091]
+    - dargaville_icm2010.cov_halves_noise = [1 0.818182 0.818182]
+    - dargaville_icm2010.cov_halves_breath = [0.727273 0.454545 0.909091]
+    - dargaville_icm2010.cov_halves_abs = [1 1 0.909091]
+    - dargaville_icm2010.cov_halves_diff = [1 0.909091 0.818182]
+    - dargaville_icm2010.cov_halves_diffb = [1 0.545455 0.909091]
+    - dargaville_icm2010.cov_oddeven_noise = [1 1 0.909091]
+    - dargaville_icm2010.cov_oddeven_breath = [0.818182 0.909091 0.909091]
+    - dargaville_icm2010.cov_oddeven_abs = [1 1 1]
+    - dargaville_icm2010.cov_oddeven_diff = [1 1 1]
+    - dargaville_icm2010.cov_oddeven_diffb = [1 0.909091 0.909091]
+    - dose_RL_sign_ok = 0.666667
+    - dose_RL_sig_diffb = 0.888889
+    - primary_name = mean_null_coverage_noise_halves
+    - primary_value = 0.712121
+- Folder: D:\Nhut\EIT_IdxUQ\runs\E12_real_known_change\20261202_195442_rev_known_change_eq5
+- Conclusion: _(fill in after looking at the figures)_
