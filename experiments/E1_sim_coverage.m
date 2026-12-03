@@ -76,13 +76,17 @@ ens_m  = E.ens_m_range(1)   + diff(E.ens_m_range)   * rand(rsE, E.n_ens, 1);
 ens_th = E.ens_rot_range(1) + diff(E.ens_rot_range) * rand(rsE, E.n_ens, 1);
 st0  = sim_states(idx_make_fmdl(cfg.model.fine, cfg.model, 0), cfg, 0);
 Gnom = nan(nk, ni); Gens = nan(E.n_ens, nk, ni); Gtgt = Gens;
+i4 = find(strcmp(idx_names(), 'dEELI_rel'));
 tb = logical(E.mod_target_blur(:)');                % per index: blurred-truth target?
 for k = 1:nk, Gnom(k, :) = idx_vec(idx_from_states(st0, ops{k}, cfg)); end
 for e = 1:E.n_ens
-    st = sim_states(idx_make_fmdl(cfg.model.fine, cfg.model, ens_m(e)), cfg, ens_th(e));
+    fe = idx_make_fmdl(cfg.model.fine, cfg.model, ens_m(e));
+    st = sim_states(fe, cfg, ens_th(e));
     gt_e = idx_vec(st.truth.g);
+    dr = sim_eeli_rec(fe, cfg, ens_th(e), ops);     % dEELI_rel as the test estimates it (P0-02)
     for k = 1:nk
         Gens(e, k, :) = idx_vec(idx_from_states(st, ops{k}, cfg));
+        Gens(e, k, i4) = dr(k);
         gb_e = idx_vec(sim_truth_blur(st.truth, psf_sigma(k), cfg));
         tg = gt_e; tg(tb) = gb_e(tb);
         Gtgt(e, k, :) = tg;

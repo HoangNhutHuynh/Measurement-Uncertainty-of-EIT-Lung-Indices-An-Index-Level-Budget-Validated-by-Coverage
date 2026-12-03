@@ -21,7 +21,7 @@ function [out, metrics] = E10_sim_pattern(cfg, R)
 %       draw over n_contrast random contrasts; intervals for D = gB - gA:
 %         dnoise   D +- z*s12
 %         dabs     D +- z*sqrt(s12^2 + 2*s_err^2)     (two absolute intervals)
-%         ddiff    D/k +- z*sqrt((s12/k)^2 + (D*s_k/k^2)^2 + s_res^2)
+%         ddiff    D/k +- z*sqrt((s12/k)^2 + (D*s_k/k^2)^2 + (s_res/k)^2)
 %       Indices GI (blurred target), CoV, RL.
 %   M1: coverage CIs by a cluster bootstrap over test draws (the noise
 %       realisations of one draw share its model error), cfg.e10.n_boot.
@@ -79,12 +79,15 @@ em = P1.ens_m_range(1)   + diff(P1.ens_m_range)   * rand(rsG, E.n_ens, 1);
 et = P1.ens_rot_range(1) + diff(P1.ens_rot_range) * rand(rsG, E.n_ens, 1);
 rsP = RandStream('mt19937ar', 'Seed', E.ens_pat_seed);
 ErrF = nan(E.n_ens, nk, ni); ErrP = ErrF; GhP = ErrF; TgP = ErrF;
+i4 = find(strcmp(names, 'dEELI_rel'));
 Dh = nan(E.n_ens, E.n_contrast, nk, nd); Dt = Dh;
 for e = 1:E.n_ens
     fF = idx_make_fmdl(cfg.model.fine, cfg.model, em(e));
     stF = sim_states(fF, cfg, et(e));
     cP  = idx_draw_pattern(cfg, rsP, E.pattern);
     stP = sim_states(fF, cP, et(e));
+    dF = sim_eeli_rec(fF, cfg, et(e), ops);         % dEELI_rel as the test estimates it (P0-02)
+    dP = sim_eeli_rec(fF, cP,  et(e), ops);
     cB = cell(1, E.n_contrast); stB = cB;
     for j = 1:E.n_contrast
         cB{j} = draw_contrast(cP, rsP, E.contrast);
@@ -93,6 +96,7 @@ for e = 1:E.n_ens
     for k = 1:nk
         [gF, tF] = noisefree(stF, ops{k}, psf(k), cfg, tb);
         [gP, tP] = noisefree(stP, ops{k}, psf(k), cP, tb);
+        gF(i4) = dF(k); gP(i4) = dP(k);
         ErrF(e, k, :) = gF - tF; ErrP(e, k, :) = gP - tP;
         GhP(e, k, :) = gP; TgP(e, k, :) = tP;
         for j = 1:E.n_contrast
@@ -151,6 +155,8 @@ nr = E.n_prior_rep;
 pat = nan(E.n_prior, 4); inP = true(E.n_prior, 1);   % vd_grad left_factor patch_sd eeli_grad
 H  = nan(E.n_prior, nr, nk, ni, nv);  W  = H;
 HD = nan(E.n_prior, nr, nk, nd, ndv); WD = HD;
+PA = nan(E.n_prior, nr, nk, ni); PB = PA; SA = PA; SB = PA;   % per-case points and noise SDs
+TGA = nan(E.n_prior, nk, ni); TGB = TGA;                      % targets of states A and B
 for t = 1:E.n_prior
     fd = idx_make_fmdl(cfg.model.fine, cfg.model, pm(t));
     cA = idx_draw_pattern(cfg, rsQ, tp);
@@ -165,6 +171,7 @@ for t = 1:E.n_prior
         TA(k, :) = target(rA.truth, psf(k), cA, tb);
         TB(k, :) = target(rB.truth, psf(k), cB, tb);
     end
+    TGA(t, :, :) = TA; TGB(t, :, :) = TB;
     [sd_ch, Gtrue] = sim_noise_model(rA.V(:, rA.peak_frame) - rA.vh, cfg, P1.snr_db(1));
     for r = 1:nr
         case_rng(E, t, r, 0, 3); DA = D0A + sd_ch .* randn(size(D0A));
@@ -176,6 +183,7 @@ for t = 1:E.n_prior
             if strcmp(cfg.uq.sd_source, 'mc'), sA = UA.sd_mc; sB = UB.sd_mc;
             else, sA = UA.sd_delta; sB = UB.sd_delta; end
             p = UA.point; g = TA(k, :); ok = ~isnan(p) & ~isnan(sA);
+            PA(t, r, k, :) = p; PB(t, r, k, :) = UB.point; SA(t, r, k, :) = sA; SB(t, r, k, :) = sB;
             cen = {p, p, p - BF(k, :), p, p - BP(k, :), Ca(k, :) + Cc(k, :) .* p};
             hw  = {z * sA, z * sqrt(sA.^2 + RF(k, :).^2), z * sqrt(sA.^2 + SF(k, :).^2), ...
                    z * sqrt(sA.^2 + RP(k, :).^2), z * sqrt(sA.^2 + SP(k, :).^2), ...
@@ -188,7 +196,7 @@ for t = 1:E.n_prior
             s12 = sqrt(sA(qd).^2 + sB(qd).^2); okd = ~isnan(d) & ~isnan(s12);
             dcen = {d, d, d ./ Km(k, :)};
             dhw  = {z * s12, z * sqrt(s12.^2 + 2 * SP(k, qd).^2), ...
-                    z * sqrt((s12 ./ Km(k, :)).^2 + (d .* Ks(k, :) ./ Km(k, :).^2).^2 + Kr(k, :).^2)};
+                    z * sqrt((s12 ./ Km(k, :)).^2 + (d .* Ks(k, :) ./ Km(k, :).^2).^2 + (Kr(k, :) ./ Km(k, :)).^2)};
             for v = 1:ndv
                 h = double(abs(dcen{v} - dt) <= dhw{v}); h(~okd) = NaN;
                 HD(t, r, k, :, v) = h; WD(t, r, k, :, v) = dhw{v};
@@ -264,6 +272,7 @@ out = struct('methods', {methods}, 'names', {names}, 'diff_names', {names(qd)}, 
     'BF', BF, 'SF', SF, 'RF', RF, 'BP', BP, 'SP', SP, 'RP', RP, ...
     'Ca', Ca, 'Cc', Cc, 'Cs', Cs, 'Km', Km, 'Ks', Ks, 'Kr', Kr, 'psf', psf, ...
     'ErrF', ErrF, 'ErrP', ErrP, 'H', H, 'W', W, 'HD', HD, 'WD', WD, ...
+    'PA', PA, 'PB', PB, 'SA', SA, 'SB', SB, 'TGA', TGA, 'TGB', TGB, ...
     'pat', pat, 'in_prior', inP, 'test_m_range', tm, 'test_rot_range', tr, ...
     'test_pattern', tp, 'test_contrast', tc, 'ens_from', ens_from);
 save(fullfile(R.dir, 'E10_results.mat'), '-struct', 'out');

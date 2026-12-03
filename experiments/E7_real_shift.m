@@ -39,7 +39,7 @@ function [out, metrics] = E7_real_shift(cfg, R)
 %      is the unblurred truth anyway). Real pairs (every segment vs segment 1):
 %        noise      Delta +- z*sd_n12                      sd_n12^2 = sd_n1^2 + sd_n2^2
 %        abs_naive  Delta +- z*sqrt(sd_n12^2 + 2*sd_err^2)  (two absolute intervals)
-%        diff       Delta/k_mean +- z*sqrt((sd_n12/k)^2 + (Delta*k_sd/k^2)^2 + sd_res^2)
+%        diff       Delta/k_mean +- z*sqrt((sd_n12/k)^2 + (Delta*k_sd/k^2)^2 + (sd_res/k)^2)
 %   Outputs: E7_ensemble.csv, E7_real_intervals.csv, E7_diff_model.csv,
 %   E7_real_diff.csv, E7_results.mat.
 %
@@ -187,7 +187,7 @@ for d = 1:numel(E.datasets)
                     wn = z * s12;
                     wa = z * sqrt(s12^2 + 2 * se(q)^2);
                     dc = dl / km(i);
-                    wd = z * sqrt((s12 / km(i))^2 + (dl * ks(i) / km(i)^2)^2 + sr(i)^2);
+                    wd = z * sqrt((s12 / km(i))^2 + (dl * ks(i) / km(i)^2)^2 + (sr(i) / km(i))^2);
                     prows{end+1} = struct('dataset', dsn, 'pair', ...
                         [U(u).label ' - seg1'], 'index', qn{q}, 'delta', dl, ...
                         'delta_corr', dc, 'hw_noise', wn, 'hw_abs_naive', wa, 'hw_diff', wd, ...

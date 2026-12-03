@@ -89,6 +89,8 @@ for e = 1:nc
         p  = idx_vec(idx_from_frames(Dc, ops{k}, cfg, rc.seg, rc.fs));
         Rc(e, k, :) = p - tg;
         g0 = idx_vec(idx_from_states(st, ops{k}, c));
+        gr = idx_from_frames(rc.V - rc.vh, ops{k}, cfg, rc.seg, rc.fs);
+        g0(strcmp(names, 'dEELI_rel')) = gr.dEELI_rel;   % matched estimator (P0-02)
         t0 = target(st.truth, psf(k), c, tb);
         Ec(e, k, :) = g0 - t0; Gc(e, k, :) = g0; Tc(e, k, :) = t0;
     end

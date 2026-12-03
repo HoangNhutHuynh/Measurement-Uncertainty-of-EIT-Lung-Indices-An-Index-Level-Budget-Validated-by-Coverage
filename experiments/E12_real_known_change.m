@@ -13,7 +13,7 @@ function [out, metrics] = E12_real_known_change(cfg, R)
 %        noise   Delta +- z*s_n12              s_n12^2 = s_nA^2 + s_nB^2 (noise MC)
 %        breath  Delta +- z*s_b12              s_b = per-breath SD / sqrt(n)
 %        abs     Delta +- z*sqrt(s_n12^2 + 2*s_err^2)       (two absolute intervals)
-%        diff    Delta/k +- z*sqrt((s_n12/k)^2 + (Delta*s_k/k^2)^2 + s_res^2)
+%        diff    Delta/k +- z*sqrt((s_n12/k)^2 + (Delta*s_k/k^2)^2 + (s_res/k)^2)
 %        diffb   as diff with s_b12 in place of s_n12
 %      Coverage of 0 per unit; summary per dataset / split / index /
 %      interval with a cluster bootstrap over recordings (files), and the SD
@@ -265,7 +265,7 @@ function [cen, hw, s12, b12] = change_intervals(dl, SA, SB, M, z)
 s12 = sqrt(SA.sn.^2 + SB.sn.^2); b12 = sqrt(SA.sb.^2 + SB.sb.^2);
 dc  = dl ./ M.km;
 cen = [dl(:), dl(:), dl(:), dc(:), dc(:)];
-gw  = @(s) sqrt((s ./ M.km).^2 + (dl .* M.ks ./ M.km.^2).^2 + M.sr.^2);
+gw  = @(s) sqrt((s ./ M.km).^2 + (dl .* M.ks ./ M.km.^2).^2 + (M.sr ./ M.km).^2);
 dw  = gw(s12); bw = gw(b12);
 hw  = z * [s12(:), b12(:), reshape(sqrt(s12.^2 + 2 * M.se.^2), [], 1), dw(:), bw(:)];
 end
