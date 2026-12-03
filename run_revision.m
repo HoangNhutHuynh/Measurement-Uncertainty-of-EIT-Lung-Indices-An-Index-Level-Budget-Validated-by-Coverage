@@ -31,6 +31,15 @@
 %   A3   rerun on the same per-case streams and bootstrap resamples, so
 %        shiftP / modP / cal equal the E10 rows (checked and printed)  (M1)
 %   A4   Monte Carlo convergence of s_n, n_mc = 60 against 1000       (M3, ~1 h)
+%   Pre-submission review 2026-12-01 (flag only_p0):
+%   E1   rerun of lam_real and greit2d with the dEELI_rel ensemble term on
+%        the recording path (sim_eeli_rec); GI, CoV, RL rows must be
+%        identical to the published runs (checked and printed)        (P0-02)
+%   A1   cluster CIs on the two new E1 folders
+%   E10  new ensemble (no ens_from) + 3 wider-prior scenarios, Eq. (5)
+%        with (s_res/k)^2, per-case points saved                (P0-02, P1-05)
+%   A3   on the new E10 terms, identical rows checked as before
+%   E7, E12  real data with the corrected Eq. (5)                     (P1-05)
 %   Results go to runs/<experiment>/<date>_<tag> and runs/RUN_LOG.md as usual.
 %   Set smoke = true first to check that the code runs.
 %
@@ -43,7 +52,9 @@ only_a2  = false;   % 2026-11-23: A1/E10/E11/A2 done
 only_study = false; % 2026-11-24: E12 and E10 misprior done
 only_followup = false;  % 2026-11-24: E2 rerun + A1 Costa, E12 n2 done
 only_baselines = false; % 2026-11-25: A3 done
-only_m1  = true;    % review 2026-11-27: E10 + A3 on shared case streams, A4
+only_m1  = false;   % review 2026-11-27: E10 + A3 on shared case streams, A4 done
+only_p0  = true;    % pre-submission review 2026-12-01: matched dEELI_rel term, Eq. (5)
+run_p0   = struct('e1', true, 'e10', true, 'e10m', [true true true], 'a3', [true true], 'real', true);
 run_m1   = struct('e10', true, 'e10m', [true true true], 'a3', [true true], 'a4', true);
 run_a3 = [true true];   % in-prior test draws, 'mis_both' test draws
 run_e2_ci = true;
@@ -53,6 +64,79 @@ run_e10m = [true true true];   % mis_geom, mis_pattern, mis_both (cfg.e10m.scen)
 
 base = default_config();
 if smoke, base = smoke_config(base); end
+
+if only_p0
+    old = {'20261121_190300_lam_real', '20261122_125730_greit2d'};
+    tags = {'rev_lam_real_rec', 'rev_greit2d_rec'};
+    mth  = {{'GN_laplace@0.3', 'GN_laplace@1', 'GN_noser@0.3', 'GN_noser@1', 'GN_tikhonov@1'}, ...
+            {'GN_noser@1', 'GREIT2D@0.01', 'GREIT2D@0.1', 'GREIT2D@1'}};
+    if run_p0.e1
+        new = cell(1, 2);
+        for j = 1:2
+            cfg = base; cfg.run.tag = tags{j};
+            cfg.recon.methods = mth{j}; cfg.e1.n_outer = 40; cfg.uq.n_mc = 60;   % as published
+            cfg.run.hypothesis = ['dEELI_rel ensemble on the recording path: shift interval at ' ...
+                                  'nominal coverage; GI, CoV, RL identical to ' old{j}];
+            run_experiment(@E1_sim_coverage, cfg);
+            new{j} = newest_run(base.run.root, 'E1_sim_coverage', cfg.run.tag);
+            if ~smoke
+                check_e1(fullfile(base.run.root, 'E1_sim_coverage', old{j}), new{j});
+            end
+        end
+        if ~smoke
+            cfg = base; cfg.run.tag = 'rev_m1_rec'; cfg.a1.e1_dirs = new;
+            cfg.a1.e2_dirs = {newest_run(base.run.root, 'E2_sim_costa', 'rev_lam_real'), ...
+                              newest_run(base.run.root, 'E2_sim_costa', 'rev_greit2d')};
+            cfg.run.hypothesis = 'cluster CIs of the E1 coverages with the matched dEELI_rel term';
+            run_experiment(@A1_cluster_ci, cfg);
+        end
+    end
+    if run_p0.e10
+        cfg = base; cfg.run.tag = 'rev_pattern_rec'; cfg.e10.ens_from = '';
+        cfg.run.hypothesis = 'new ensemble (dEELI_rel on the recording path), Eq. (5) with (s_res/k)^2';
+        run_experiment(@E10_sim_pattern, cfg);
+    end
+    if any(run_p0.e10m) || any(run_p0.a3)
+        ens = newest_run(base.run.root, 'E10_sim_pattern', 'rev_pattern_rec');
+    end
+    e10dir = struct('in', '', 'both', '');
+    if ~smoke && (any(run_p0.e10m) || any(run_p0.a3)), e10dir.in = ens; end
+    for j = find(run_p0.e10m)
+        sc = base.e10m.scen(j);
+        cfg = base; cfg.run.tag = ['rev_' sc.name '_rec'];
+        cfg.e10.test_m_range = sc.test_m_range; cfg.e10.test_rot_range = sc.test_rot_range;
+        cfg.e10.test_pattern = sc.test_pattern;
+        if ~smoke, cfg.e10.ens_from = ens; end
+        cfg.run.hypothesis = sprintf('%s with the matched dEELI_rel term', sc.name);
+        run_experiment(@E10_sim_pattern, cfg);
+        if j == 3, e10dir.both = newest_run(base.run.root, 'E10_sim_pattern', cfg.run.tag); end
+    end
+    tags = {'rev_baselines_rec', 'rev_baselines_misboth_rec'}; key = {'in', 'both'};
+    for j = find(run_p0.a3)
+        cfg = base; cfg.run.tag = tags{j};
+        if smoke, cfg.a3.ens_from = ''; else, cfg.a3.ens_from = ens; end
+        if j == 2
+            sc = base.e10m.scen(3);
+            cfg.e10.test_m_range = sc.test_m_range; cfg.e10.test_rot_range = sc.test_rot_range;
+            cfg.e10.test_pattern = sc.test_pattern;
+        end
+        cfg.run.hypothesis = 'A3 on the new E10 terms: shiftP / modP / cal identical to E10';
+        run_experiment(@A3_baselines, cfg);
+        if ~isempty(e10dir.(key{j})) && ~smoke
+            check_a3_e10(e10dir.(key{j}), newest_run(base.run.root, 'A3_baselines', tags{j}));
+        end
+    end
+    if run_p0.real
+        cfg = base; cfg.run.tag = 'shift_diff_eq5';
+        cfg.run.hypothesis = 'Eq. (5) with (s_res/k)^2: CoV within-subject half-widths change by < 1%';
+        run_experiment(@E7_real_shift, cfg);
+        cfg = base; cfg.run.tag = 'rev_known_change_eq5';
+        cfg.e12.min_breaths = 2; cfg.e12.skip_frac = 0;
+        cfg.run.hypothesis = 'Eq. (5) with (s_res/k)^2: counts of excluded zero unchanged';
+        run_experiment(@E12_real_known_change, cfg);
+    end
+    return
+end
 
 if only_m1
     ens = base.e10m.ens_from;                         % same ensemble terms as the published runs
@@ -217,6 +301,19 @@ L = L([L.isdir]);
 if isempty(L), error('IdxUQ:run', 'No run %s/*_%s found.', exp_name, tag); end
 [~, i] = max([L.datenum]);
 d = fullfile(L(i).folder, L(i).name);
+end
+
+function check_e1(d_old, d_new)
+%only the dEELI_rel rows may differ from the published E1 run
+A = readtable(fullfile(d_old, 'E1_prior_coverage.csv'));
+B = readtable(fullfile(d_new, 'E1_prior_coverage.csv'));
+assert(isequal(A.method, B.method) && isequal(A.index, B.index), 'E1 rerun: rows differ');
+e = strcmp(A.index, 'dEELI_rel');
+d = abs([A.cov_prior_shift - B.cov_prior_shift, A.cov_prior_noise - B.cov_prior_noise, A.hw_shift - B.hw_shift]);
+fprintf('check_e1: max |old - new| for GI, CoV, RL = %.3g (must be 0)\n', max(max(d(~e, :))));
+if max(max(d(~e, :))) > 1e-9, warning('IdxUQ:p0', 'E1 rerun changed GI/CoV/RL: random stream moved.'); end
+disp(table(B.method(e), A.cov_prior_shift(e), B.cov_prior_shift(e), A.hw_shift(e), B.hw_shift(e), ...
+    'VariableNames', {'method', 'shift_old', 'shift_new', 'hw_old', 'hw_new'}));
 end
 
 function check_a3_e10(d_e10, d_a3)
