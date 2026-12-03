@@ -1,0 +1,685 @@
+=== A1_cluster_ci | 20261202_125805_rev_m1_rec | started 2026-12-02 12:58:05
+MATLAB 26.1.0.3346908 (R2026a) Update 5
+EIDORS 3.12
+Hypothesis: cluster CIs of the E1 coverages with the matched dEELI_rel term
+    <strong>source</strong>          <strong>method</strong>              <strong>index</strong>        <strong>interval</strong>     <strong>coverage</strong>     <strong>ci_lo</strong>     <strong>ci_hi</strong>     <strong>binom_halfwidth</strong>     <strong>deff</strong>      <strong>n_draws</strong>    <strong>n_rep</strong>
+    <strong>______</strong>    <strong>__________________</strong>    <strong>_____________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_______</strong>    <strong>______</strong>    <strong>_______________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>_____</strong>
+
+    {'E1'}    {'GN_laplace@0.3'}    {'GI'       }    {'shift'}      0.955        0.89         1       0.021359         8.1868      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'GI'       }    {'mod'  }       0.92        0.84      0.98       0.021359         6.9898      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'CoV'      }    {'shift'}       0.98        0.96     0.995       0.021359         1.5687      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'CoV'      }    {'mod'  }     0.9625      0.9325    0.9875       0.021359         2.2662      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'RL'       }    {'shift'}     0.9275       0.835         1       0.021359         9.5016      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'RL'       }    {'mod'  }     0.9275       0.835         1       0.021359         9.5016      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'dEELI_rel'}    {'shift'}      0.975        0.96    0.9875       0.021359        0.74965      40        10  
+    {'E1'}    {'GN_laplace@0.3'}    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'GI'       }    {'shift'}     0.9475      0.8825    0.9925       0.021359         6.4534      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'GI'       }    {'mod'  }     0.9925      0.9775         1       0.021359         2.8503      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'CoV'      }    {'shift'}       0.95       0.885      0.99       0.021359         6.0885      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'RL'       }    {'shift'}     0.9125       0.825    0.9875       0.021359         9.1326      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'RL'       }    {'mod'  }      0.915       0.825      0.99       0.021359         9.1248      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'dEELI_rel'}    {'shift'}     0.9875      0.9775    0.9975       0.021359        0.88401      40        10  
+    {'E1'}    {'GN_laplace@1'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'GI'       }    {'shift'}       0.96       0.915    0.9975       0.021359         4.9242      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'GI'       }    {'mod'  }      0.985       0.965         1       0.021359         2.2453      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'CoV'      }    {'shift'}     0.9725        0.92         1       0.021359         9.1462      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'RL'       }    {'shift'}     0.9125     0.82244     0.985       0.021359         8.5538      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'RL'       }    {'mod'  }      0.915       0.825      0.99       0.021359         9.1248      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'dEELI_rel'}    {'shift'}       0.98      0.9675    0.9925       0.021359        0.83352      40        10  
+    {'E1'}    {'GN_noser@0.3'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'GI'       }    {'shift'}      0.965        0.93      0.99       0.021359         2.8009      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'GI'       }    {'mod'  }       0.94      0.8725    0.9875       0.021359         6.3527      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'RL'       }    {'shift'}      0.945        0.87         1       0.021359         8.5315      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'RL'       }    {'mod'  }      0.945        0.87         1       0.021359         9.2021      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'dEELI_rel'}    {'shift'}       0.99        0.98    0.9975       0.021359        0.95069      40        10  
+    {'E1'}    {'GN_noser@1'    }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'GI'       }    {'shift'}       0.94       0.875      0.99       0.021359         6.3383      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'GI'       }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'RL'       }    {'shift'}       0.97      0.9375     0.995       0.021359         3.2063      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'RL'       }    {'mod'  }     0.9475     0.89994    0.9875       0.021359         4.1712      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'dEELI_rel'}    {'shift'}     0.9925      0.9825         1       0.021359        0.96136      40        10  
+    {'E1'}    {'GN_tikhonov@1' }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'GI'       }    {'shift'}     0.9575         0.9         1       0.021359          6.538      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'GI'       }    {'mod'  }       0.99       0.975         1       0.021359         1.8759      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'CoV'      }    {'mod'  }      0.995       0.985         1       0.021359          1.944      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'RL'       }    {'shift'}     0.8925      0.7925    0.9725       0.021359         9.3224      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'RL'       }    {'mod'  }     0.9225       0.845    0.9875       0.021359         7.6048      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'dEELI_rel'}    {'shift'}     0.9975      0.9925         1       0.021359         1.0003      40        10  
+    {'E1'}    {'GREIT2D@0.01'  }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'GI'       }    {'shift'}     0.9325        0.85         1       0.021359         8.9836      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'GI'       }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'RL'       }    {'shift'}     0.9525        0.88         1       0.021359         9.1215      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'RL'       }    {'mod'  }     0.9475      0.8725         1       0.021359         9.1603      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'dEELI_rel'}    {'shift'}     0.9975      0.9925         1       0.021359          1.011      40        10  
+    {'E1'}    {'GREIT2D@0.1'   }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'GI'       }    {'shift'}      0.975       0.925         1       0.021359         9.7739      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'GI'       }    {'mod'  }      0.975       0.925         1       0.021359         9.7739      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'CoV'      }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'CoV'      }    {'mod'  }          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'RL'       }    {'shift'}          1           1         1       0.021359              0      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'RL'       }    {'mod'  }     0.9975      0.9925         1       0.021359        0.96955      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'dEELI_rel'}    {'shift'}     0.9975      0.9925         1       0.021359          1.011      40        10  
+    {'E1'}    {'GREIT2D@1'     }    {'dEELI_rel'}    {'mod'  }          1           1         1       0.021359              0      40        10  
+
+    <strong>source</strong>              <strong>method</strong>                  <strong>index</strong>       <strong>interval</strong>     <strong>coverage</strong>     <strong>ci_lo</strong>      <strong>ci_hi</strong>     <strong>binom_halfwidth</strong>     <strong>deff</strong>      <strong>n_draws</strong>    <strong>n_rep</strong>
+    <strong>______</strong>    <strong>___________________________</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>_______________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>_____</strong>
+
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@14'  }    {'shift'}       0.98        0.95          1       0.042717        0.94148      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@12'  }    {'shift'}       0.75        0.65       0.84       0.042717         1.1484      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@10'  }    {'shift'}       0.81        0.69       0.91       0.042717          2.054      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@8'   }    {'shift'}       0.92        0.84       0.99       0.042717         2.1234      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL@6'   }    {'shift'}       0.96        0.92       0.99       0.042717        0.80401      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@20'  }    {'shift'}       0.95         0.9       0.99       0.042717          1.244      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@18'  }    {'shift'}       0.94        0.88       0.99       0.042717         1.5067      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@16'  }    {'shift'}       0.86        0.74       0.95       0.042717         2.3605      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@14'  }    {'shift'}       0.85        0.77       0.92       0.042717         1.2505      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@12'  }    {'shift'}       0.97        0.94          1       0.042717        0.88697      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.92165      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'Pcross' }    {'shift'}       0.95         0.9       0.99       0.042717         1.2104      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'CL_mean'}    {'shift'}     0.9275     0.89875     0.9525       0.042717        0.28769      20         5  
+    {'E2'}    {'GN_laplace@0.3|none'    }    {'OD_mean'}    {'shift'}      0.945     0.90875     0.9725       0.042717        0.49893      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@16'  }    {'shift'}       0.99        0.97          1       0.042717        0.96925      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.96925      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.90455      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@10'  }    {'shift'}       0.93        0.82          1       0.042717         3.5152      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@8'   }    {'shift'}       0.95     0.86975          1       0.042717         3.0997      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL@6'   }    {'shift'}       0.98        0.95          1       0.042717        0.90489      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@20'  }    {'shift'}       0.94        0.86          1       0.042717         2.2527      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@18'  }    {'shift'}       0.94        0.84          1       0.042717         3.3325      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@16'  }    {'shift'}       0.93        0.82          1       0.042717          3.566      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@14'  }    {'shift'}       0.95        0.86          1       0.042717         3.4307      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@12'  }    {'shift'}       0.98        0.94          1       0.042717         2.0045      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'Pcross' }    {'shift'}       0.96        0.89          1       0.042717         2.4758      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'CL_mean'}    {'shift'}     0.9775      0.9475    0.99875       0.042717        0.83364      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly2'   }    {'OD_mean'}    {'shift'}      0.965      0.9075          1       0.042717         1.8536      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@16'  }    {'shift'}       0.99        0.97          1       0.042717        0.96925      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@14'  }    {'shift'}       0.98        0.94          1       0.042717         1.9583      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@12'  }    {'shift'}       0.96        0.89          1       0.042717           2.23      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@10'  }    {'shift'}       0.94        0.85          1       0.042717         2.6805      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@8'   }    {'shift'}       0.92        0.81          1       0.042717         3.4388      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL@6'   }    {'shift'}       0.97        0.94          1       0.042717        0.84234      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.89065      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@18'  }    {'shift'}       0.95        0.85          1       0.042717         5.1694      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@16'  }    {'shift'}       0.95        0.86          1       0.042717         3.4059      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@14'  }    {'shift'}       0.98        0.94          1       0.042717         2.0045      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'Pcross' }    {'shift'}       0.95        0.88          1       0.042717         2.1112      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'CL_mean'}    {'shift'}       0.97       0.935    0.99375       0.042717        0.84275      20         5  
+    {'E2'}    {'GN_laplace@0.3|poly3'   }    {'OD_mean'}    {'shift'}       0.98       0.945    0.99875       0.042717         1.3171      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@14'  }    {'shift'}       0.98        0.95          1       0.042717        0.93114      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@12'  }    {'shift'}       0.95         0.9       0.99       0.042717         1.1026      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@10'  }    {'shift'}       0.91        0.82       0.98       0.042717         2.1236      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@8'   }    {'shift'}       0.92        0.81          1       0.042717         3.4538      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL@6'   }    {'shift'}       0.97        0.91          1       0.042717         2.7257      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@20'  }    {'shift'}       0.95        0.88          1       0.042717          2.148      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@18'  }    {'shift'}       0.93        0.81          1       0.042717          4.216      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@16'  }    {'shift'}       0.94        0.83          1       0.042717         4.4398      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@14'  }    {'shift'}       0.93        0.81          1       0.042717          4.216      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@12'  }    {'shift'}       0.96        0.88          1       0.042717         4.0925      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'Pcross' }    {'shift'}       0.93        0.81          1       0.042717         3.8976      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'CL_mean'}    {'shift'}    0.96625        0.93    0.99128       0.042717        0.85378      20         5  
+    {'E2'}    {'GN_laplace@0.3|movmean3'}    {'OD_mean'}    {'shift'}    0.96375     0.90125          1       0.042717         2.2207      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@12'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.82879      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@10'  }    {'shift'}       0.97        0.94          1       0.042717        0.89401      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@8'   }    {'shift'}       0.98        0.95          1       0.042717        0.90232      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@20'  }    {'shift'}       0.94        0.88       0.99       0.042717         1.4592      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@18'  }    {'shift'}       0.89        0.82       0.95       0.042717         1.1535      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@16'  }    {'shift'}       0.83         0.7       0.94       0.042717         2.7403      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@14'  }    {'shift'}       0.73        0.59       0.85       0.042717         2.2901      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@12'  }    {'shift'}       0.92        0.87       0.97       0.042717        0.90474      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.97918      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'CL_mean'}    {'shift'}     0.9875     0.97875      0.995       0.042717        0.16206      20         5  
+    {'E2'}    {'GN_laplace@1|none'      }    {'OD_mean'}    {'shift'}    0.91375     0.87375    0.94875       0.042717        0.47428      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@14'  }    {'shift'}       0.97        0.92          1       0.042717         1.5612      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.86147      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@18'  }    {'shift'}       0.97        0.94          1       0.042717        0.86147      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@16'  }    {'shift'}       0.97        0.94          1       0.042717        0.86147      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@14'  }    {'shift'}       0.96        0.91          1       0.042717         1.3379      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'Pcross' }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'CL_mean'}    {'shift'}     0.9925      0.9825          1       0.042717        0.26043      20         5  
+    {'E2'}    {'GN_laplace@1|poly2'     }    {'OD_mean'}    {'shift'}     0.9825     0.96625    0.99625       0.042717        0.34037      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@14'  }    {'shift'}       0.98        0.95          1       0.042717        0.93114      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.92029      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@20'  }    {'shift'}       0.98        0.94          1       0.042717         1.8621      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@18'  }    {'shift'}       0.92        0.83       0.99       0.042717          2.437      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@16'  }    {'shift'}       0.87        0.74       0.97       0.042717         3.2297      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@14'  }    {'shift'}       0.94        0.85          1       0.042717         2.8852      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@12'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.82047      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.89439      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'Pcross' }    {'shift'}       0.95         0.9       0.99       0.042717         1.1782      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'CL_mean'}    {'shift'}    0.99375     0.98625          1       0.042717        0.19642      20         5  
+    {'E2'}    {'GN_laplace@1|poly3'     }    {'OD_mean'}    {'shift'}    0.95625      0.9225      0.985       0.042717        0.65353      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.92029      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@8'   }    {'shift'}       0.98        0.95          1       0.042717        0.92029      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@20'  }    {'shift'}       0.94        0.87       0.99       0.042717         1.7142      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@18'  }    {'shift'}       0.93        0.86       0.98       0.042717         1.5014      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@16'  }    {'shift'}       0.93        0.86       0.98       0.042717         1.6034      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@14'  }    {'shift'}       0.91        0.82       0.99       0.042717         2.3133      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@12'  }    {'shift'}       0.91        0.84       0.97       0.042717         1.3068      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'Pcross' }    {'shift'}       0.95         0.9       0.99       0.042717         1.1782      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'CL_mean'}    {'shift'}     0.9925     0.98125          1       0.042717        0.34076      20         5  
+    {'E2'}    {'GN_laplace@1|movmean3'  }    {'OD_mean'}    {'shift'}     0.9525     0.92125     0.9775       0.042717        0.48238      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@14'  }    {'shift'}       0.98        0.95          1       0.042717        0.91183      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@12'  }    {'shift'}       0.97        0.92          1       0.042717         1.5392      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.93142      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@20'  }    {'shift'}       0.95         0.9       0.99       0.042717         1.1954      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@18'  }    {'shift'}       0.92        0.86       0.97       0.042717          1.216      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@16'  }    {'shift'}        0.8         0.7       0.89       0.042717         1.6609      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@14'  }    {'shift'}       0.81        0.69       0.91       0.042717         2.2462      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@12'  }    {'shift'}       0.94        0.87       0.99       0.042717          1.829      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'Pcross' }    {'shift'}       0.97        0.94          1       0.042717        0.86644      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'CL_mean'}    {'shift'}    0.99125        0.98    0.99875       0.042717        0.29728      20         5  
+    {'E2'}    {'GN_noser@0.3|none'      }    {'OD_mean'}    {'shift'}     0.9275     0.89375     0.9575       0.042717         0.4045      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@20'  }    {'shift'}       0.98        0.95          1       0.042717        0.89203      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@18'  }    {'shift'}       0.99        0.97          1       0.042717        0.95555      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@16'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@14'  }    {'shift'}       0.97        0.94          1       0.042717        0.89149      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.92268      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'Pcross' }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'CL_mean'}    {'shift'}    0.99875     0.99625          1       0.042717        0.11735      20         5  
+    {'E2'}    {'GN_noser@0.3|poly2'     }    {'OD_mean'}    {'shift'}    0.98625     0.96875     0.9975       0.042717        0.42069      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@14'  }    {'shift'}       0.97        0.91          1       0.042717            2.9      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.96925      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.89684      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@18'  }    {'shift'}       0.94        0.87       0.99       0.042717         1.7511      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@16'  }    {'shift'}       0.91        0.83       0.98       0.042717         1.7713      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@14'  }    {'shift'}       0.93        0.83          1       0.042717          2.875      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@12'  }    {'shift'}       0.95        0.88          1       0.042717         2.0438      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.93114      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'Pcross' }    {'shift'}       0.97        0.92          1       0.042717         1.4768      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'CL_mean'}    {'shift'}     0.9925     0.97875          1       0.042717        0.50288      20         5  
+    {'E2'}    {'GN_noser@0.3|poly3'     }    {'OD_mean'}    {'shift'}       0.96     0.92875    0.98375       0.042717        0.52228      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@14'  }    {'shift'}       0.98        0.94          1       0.042717         1.9136      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.82123      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@18'  }    {'shift'}       0.94        0.87       0.99       0.042717         1.7528      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@16'  }    {'shift'}       0.95         0.9       0.99       0.042717         1.1763      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@14'  }    {'shift'}       0.91        0.79       0.98       0.042717         3.1064      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@12'  }    {'shift'}        0.9        0.79       0.99       0.042717         2.8058      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'Pcross' }    {'shift'}       0.95        0.88          1       0.042717         1.9452      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'CL_mean'}    {'shift'}    0.99625     0.98875          1       0.042717        0.35294      20         5  
+    {'E2'}    {'GN_noser@0.3|movmean3'  }    {'OD_mean'}    {'shift'}    0.95875     0.92875    0.98125       0.042717        0.46968      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@12'  }    {'shift'}       0.96        0.89          1       0.042717         2.3592      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@10'  }    {'shift'}       0.97        0.92          1       0.042717         1.5443      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL@6'   }    {'shift'}       0.97        0.94          1       0.042717        0.87285      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@20'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.88918      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@18'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.85685      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@16'  }    {'shift'}       0.91        0.82       0.98       0.042717         2.1256      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@14'  }    {'shift'}       0.96         0.9          1       0.042717          1.924      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@12'  }    {'shift'}       0.93        0.86       0.98       0.042717         1.6353      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717         0.9515      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'CL_mean'}    {'shift'}    0.98625     0.96625    0.99875       0.042717        0.55696      20         5  
+    {'E2'}    {'GN_noser@1|none'        }    {'OD_mean'}    {'shift'}      0.965       0.935    0.98875       0.042717        0.55401      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.96925      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL@6'   }    {'shift'}       0.98        0.95          1       0.042717        0.88903      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717        0.98232      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@18'  }    {'shift'}       0.98        0.95          1       0.042717        0.94803      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@16'  }    {'shift'}       0.95        0.87          1       0.042717         2.5049      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@14'  }    {'shift'}       0.96        0.91          1       0.042717         1.3455      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.93114      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'CL_mean'}    {'shift'}     0.9925     0.98375    0.99875       0.042717        0.21301      20         5  
+    {'E2'}    {'GN_noser@1|poly2'       }    {'OD_mean'}    {'shift'}       0.98        0.96     0.9975       0.042717        0.47681      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@14'  }    {'shift'}       0.94        0.85          1       0.042717         2.9123      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@12'  }    {'shift'}       0.98        0.94          1       0.042717         2.0183      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.87034      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@18'  }    {'shift'}       0.94        0.89       0.98       0.042717         1.1159      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@16'  }    {'shift'}       0.95         0.9       0.99       0.042717         1.2335      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.92268      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'Pcross' }    {'shift'}       0.95        0.88          1       0.042717          2.064      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'CL_mean'}    {'shift'}    0.98625        0.97          1       0.042717        0.42651      20         5  
+    {'E2'}    {'GN_noser@1|poly3'       }    {'OD_mean'}    {'shift'}    0.97875      0.9625    0.99125       0.042717        0.26751      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@14'  }    {'shift'}       0.97        0.94          1       0.042717        0.87071      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@12'  }    {'shift'}       0.97        0.91          1       0.042717         3.0587      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@20'  }    {'shift'}       0.94        0.88       0.99       0.042717         1.4988      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@18'  }    {'shift'}       0.88        0.78       0.96       0.042717         2.2253      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@16'  }    {'shift'}       0.87        0.76       0.96       0.042717         2.4435      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@14'  }    {'shift'}       0.93        0.85       0.99       0.042717         1.9924      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@12'  }    {'shift'}       0.97        0.94          1       0.042717        0.89386      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'Pcross' }    {'shift'}       0.94        0.87       0.99       0.042717         1.7099      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'CL_mean'}    {'shift'}     0.9925     0.98375    0.99875       0.042717        0.21827      20         5  
+    {'E2'}    {'GN_noser@1|movmean3'    }    {'OD_mean'}    {'shift'}    0.94875     0.90625     0.9825       0.042717        0.78512      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@14'  }    {'shift'}       0.97        0.94          1       0.042717         0.8552      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@12'  }    {'shift'}       0.95        0.88          1       0.042717          2.033      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@10'  }    {'shift'}       0.95        0.86          1       0.042717         3.2631      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@20'  }    {'shift'}       0.98        0.94          1       0.042717         1.9347      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@18'  }    {'shift'}       0.95        0.88          1       0.042717         2.0743      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@16'  }    {'shift'}       0.94        0.88       0.99       0.042717         1.4275      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@14'  }    {'shift'}       0.96        0.91          1       0.042717         1.3846      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@12'  }    {'shift'}       0.95         0.9       0.99       0.042717         1.2088      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'Pcross' }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'CL_mean'}    {'shift'}     0.9825      0.9575     0.9975       0.042717        0.70066      20         5  
+    {'E2'}    {'GN_tikhonov@1|none'     }    {'OD_mean'}    {'shift'}     0.9725     0.94875     0.9925       0.042717        0.48158      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@14'  }    {'shift'}       0.97        0.92          1       0.042717         1.6072      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@12'  }    {'shift'}       0.94        0.85          1       0.042717         2.8564      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@10'  }    {'shift'}       0.96         0.9          1       0.042717         1.8648      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@8'   }    {'shift'}       0.98        0.95          1       0.042717        0.91336      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL@6'   }    {'shift'}       0.98        0.94          1       0.042717         1.8963      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717        0.97847      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@18'  }    {'shift'}       0.97        0.92          1       0.042717         1.5838      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@16'  }    {'shift'}       0.95        0.88          1       0.042717         2.0743      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@14'  }    {'shift'}       0.96        0.89          1       0.042717         2.4037      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@12'  }    {'shift'}       0.97        0.92          1       0.042717         1.5586      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'Pcross' }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'CL_mean'}    {'shift'}    0.97875     0.95625    0.99625       0.042717        0.51675      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly2'    }    {'OD_mean'}    {'shift'}       0.98      0.9525     0.9975       0.042717        0.77739      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@14'  }    {'shift'}       0.93        0.84          1       0.042717         2.5521      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.92029      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.92029      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@8'   }    {'shift'}       0.97        0.92          1       0.042717         1.5443      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@20'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.85581      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@18'  }    {'shift'}       0.93        0.85       0.99       0.042717         1.9239      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@16'  }    {'shift'}       0.93        0.85       0.99       0.042717         1.9214      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@14'  }    {'shift'}       0.97        0.92          1       0.042717         1.5646      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.99211      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.95755      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'CL_mean'}    {'shift'}    0.98125        0.96    0.99875       0.042717        0.53653      20         5  
+    {'E2'}    {'GN_tikhonov@1|poly3'    }    {'OD_mean'}    {'shift'}     0.9725       0.945    0.99375       0.042717        0.60608      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@14'  }    {'shift'}       0.91        0.81       0.99       0.042717         2.7973      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@12'  }    {'shift'}       0.96        0.89          1       0.042717         2.4661      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@10'  }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@8'   }    {'shift'}       0.99        0.97          1       0.042717        0.94712      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.88835      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@18'  }    {'shift'}       0.96        0.91          1       0.042717         1.3958      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@16'  }    {'shift'}       0.94        0.85          1       0.042717         2.9002      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@14'  }    {'shift'}       0.95        0.88          1       0.042717         2.0435      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.92392      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.99898      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'CL_mean'}    {'shift'}       0.98     0.95875    0.99625       0.042717        0.49843      20         5  
+    {'E2'}    {'GN_tikhonov@1|movmean3' }    {'OD_mean'}    {'shift'}      0.975     0.94625    0.99375       0.042717         0.6584      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.96609      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.92508      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@10'  }    {'shift'}       0.96         0.9          1       0.042717         1.7949      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@8'   }    {'shift'}       0.97        0.92          1       0.042717         1.4955      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL@6'   }    {'shift'}       0.97        0.94          1       0.042717        0.88653      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.87295      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@18'  }    {'shift'}       0.98        0.95          1       0.042717        0.93322      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@16'  }    {'shift'}       0.97        0.93          1       0.042717        0.91119      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@14'  }    {'shift'}       0.97        0.92          1       0.042717         1.5437      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@12'  }    {'shift'}       0.96        0.91          1       0.042717         1.3617      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'Pcross' }    {'shift'}       0.97        0.94          1       0.042717        0.86505      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'CL_mean'}    {'shift'}    0.98375     0.96625    0.99625       0.042717        0.36005      20         5  
+    {'E2'}    {'GREIT2D@0.01|none'      }    {'OD_mean'}    {'shift'}    0.98125     0.96375    0.99375       0.042717        0.32538      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.94844      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.94743      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@8'   }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL@6'   }    {'shift'}       0.99        0.97          1       0.042717        0.94844      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@18'  }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@16'  }    {'shift'}       0.97        0.92          1       0.042717         1.5986      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@14'  }    {'shift'}       0.95        0.86          1       0.042717          3.365      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@12'  }    {'shift'}       0.98        0.94          1       0.042717              2      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'CL_mean'}    {'shift'}       0.99     0.97125          1       0.042717        0.73657      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly2'     }    {'OD_mean'}    {'shift'}      0.985        0.96          1       0.042717        0.78713      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.94844      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@8'   }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL@6'   }    {'shift'}       0.97        0.94          1       0.042717        0.86341      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@18'  }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@16'  }    {'shift'}       0.98        0.95          1       0.042717        0.95602      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@14'  }    {'shift'}       0.98        0.94          1       0.042717         2.0494      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'Pcross' }    {'shift'}       0.95        0.86          1       0.042717         3.3166      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'CL_mean'}    {'shift'}       0.99     0.97375          1       0.042717        0.53767      20         5  
+    {'E2'}    {'GREIT2D@0.01|poly3'     }    {'OD_mean'}    {'shift'}     0.9925     0.98125          1       0.042717        0.35399      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@12'  }    {'shift'}       0.98        0.94          1       0.042717         2.0494      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@8'   }    {'shift'}       0.97        0.92          1       0.042717         1.5464      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL@6'   }    {'shift'}       0.98        0.95          1       0.042717        0.92508      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@16'  }    {'shift'}       0.98        0.95          1       0.042717        0.94806      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@14'  }    {'shift'}       0.96        0.92       0.99       0.042717        0.88399      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'Pcross' }    {'shift'}       0.97        0.94          1       0.042717        0.85788      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'CL_mean'}    {'shift'}    0.98875     0.97125          1       0.042717        0.51891      20         5  
+    {'E2'}    {'GREIT2D@0.01|movmean3'  }    {'OD_mean'}    {'shift'}     0.9925       0.985     0.9975       0.042717        0.13901      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@12'  }    {'shift'}       0.97        0.92          1       0.042717         1.6395      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@10'  }    {'shift'}       0.97        0.91          1       0.042717          2.904      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@8'   }    {'shift'}       0.98        0.95          1       0.042717        0.92956      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL@6'   }    {'shift'}       0.97        0.92          1       0.042717         1.6122      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717         0.9467      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@18'  }    {'shift'}       0.97        0.94          1       0.042717        0.85446      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@16'  }    {'shift'}       0.99        0.97          1       0.042717         0.9977      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@14'  }    {'shift'}       0.97        0.93          1       0.042717        0.89781      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@12'  }    {'shift'}       0.95        0.88          1       0.042717         2.0257      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'Pcross' }    {'shift'}       0.96        0.89          1       0.042717         2.3975      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'CL_mean'}    {'shift'}    0.98625      0.9725     0.9975       0.042717        0.31966      20         5  
+    {'E2'}    {'GREIT2D@0.1|none'       }    {'OD_mean'}    {'shift'}    0.98375     0.97125    0.99375       0.042717         0.1968      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@12'  }    {'shift'}       0.97        0.92          1       0.042717         1.5914      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@8'   }    {'shift'}       0.97        0.94          1       0.042717        0.88157      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL@6'   }    {'shift'}       0.97        0.92          1       0.042717         1.5423      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717        0.94585      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@18'  }    {'shift'}       0.97        0.93          1       0.042717        0.89497      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@16'  }    {'shift'}       0.98        0.95          1       0.042717        0.91758      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@14'  }    {'shift'}       0.95        0.88          1       0.042717         2.0631      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@12'  }    {'shift'}       0.94        0.83          1       0.042717         4.4334      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'Pcross' }    {'shift'}       0.98        0.95          1       0.042717        0.92338      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'CL_mean'}    {'shift'}    0.98625        0.97    0.99875       0.042717        0.38347      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly2'      }    {'OD_mean'}    {'shift'}    0.97875        0.96    0.99375       0.042717        0.37413      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@14'  }    {'shift'}       0.96        0.89          1       0.042717         2.3974      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@10'  }    {'shift'}       0.98        0.95          1       0.042717        0.92508      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@8'   }    {'shift'}       0.98        0.95          1       0.042717        0.92508      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL@6'   }    {'shift'}       0.97        0.92          1       0.042717         1.6122      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@20'  }    {'shift'}       0.99        0.97          1       0.042717         0.9467      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@18'  }    {'shift'}       0.97        0.94          1       0.042717        0.87392      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@16'  }    {'shift'}       0.96         0.9          1       0.042717         1.8309      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@14'  }    {'shift'}       0.95        0.87          1       0.042717         2.5488      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@12'  }    {'shift'}       0.99        0.97          1       0.042717        0.96716      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'Pcross' }    {'shift'}       0.98        0.95          1       0.042717        0.92956      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'CL_mean'}    {'shift'}    0.98625     0.97125    0.99875       0.042717        0.34307      20         5  
+    {'E2'}    {'GREIT2D@0.1|poly3'      }    {'OD_mean'}    {'shift'}     0.9825     0.96125    0.99875       0.042717        0.54396      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@12'  }    {'shift'}       0.98        0.95          1       0.042717        0.98296      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717         1.9162      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@8'   }    {'shift'}       0.96        0.89          1       0.042717         2.3606      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL@6'   }    {'shift'}       0.96        0.91          1       0.042717         1.3517      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@20'  }    {'shift'}       0.98        0.95          1       0.042717         0.8866      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@18'  }    {'shift'}       0.98        0.95          1       0.042717        0.92956      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@16'  }    {'shift'}       0.98        0.95          1       0.042717        0.92865      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@14'  }    {'shift'}       0.96         0.9          1       0.042717         1.8309      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@12'  }    {'shift'}       0.97        0.91          1       0.042717         2.8987      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'Pcross' }    {'shift'}       0.99        0.97          1       0.042717        0.94844      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'CL_mean'}    {'shift'}      0.985     0.96625    0.99875       0.042717        0.45609      20         5  
+    {'E2'}    {'GREIT2D@0.1|movmean3'   }    {'OD_mean'}    {'shift'}    0.98375     0.96625     0.9975       0.042717        0.41578      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@12'  }    {'shift'}       0.97        0.92          1       0.042717         1.5533      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@10'  }    {'shift'}       0.98        0.94          1       0.042717          1.911      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@8'   }    {'shift'}       0.96        0.88          1       0.042717         3.9016      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL@6'   }    {'shift'}       0.96        0.89          1       0.042717         2.3545      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@20'  }    {'shift'}       0.96        0.91          1       0.042717          1.362      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@18'  }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@16'  }    {'shift'}       0.97        0.91          1       0.042717          2.896      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@14'  }    {'shift'}       0.98        0.95          1       0.042717        0.90781      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@12'  }    {'shift'}       0.99        0.97          1       0.042717         0.9467      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'Pcross' }    {'shift'}       0.97        0.91          1       0.042717          2.896      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'CL_mean'}    {'shift'}    0.98375     0.95875    0.99875       0.042717        0.74376      20         5  
+    {'E2'}    {'GREIT2D@1|none'         }    {'OD_mean'}    {'shift'}    0.98125     0.95125    0.99875       0.042717         0.9736      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@14'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@12'  }    {'shift'}       0.92        0.79          1       0.042717         4.3248      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@10'  }    {'shift'}       0.96         0.9          1       0.042717         1.8979      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@8'   }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL@6'   }    {'shift'}       0.93        0.81          1       0.042717         4.0083      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@20'  }    {'shift'}       0.96        0.88          1       0.042717         3.9016      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@18'  }    {'shift'}       0.96        0.88          1       0.042717         3.9016      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@16'  }    {'shift'}       0.92         0.8          1       0.042717          4.118      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@14'  }    {'shift'}       0.93        0.81          1       0.042717         4.0764      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@12'  }    {'shift'}       0.95        0.85          1       0.042717         5.1578      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'Pcross' }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'CL_mean'}    {'shift'}       0.97     0.93375     0.9975       0.042717        0.90481      20         5  
+    {'E2'}    {'GREIT2D@1|poly2'        }    {'OD_mean'}    {'shift'}      0.965     0.91875          1       0.042717          1.255      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@14'  }    {'shift'}       0.99        0.97          1       0.042717        0.94844      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@12'  }    {'shift'}       0.95        0.86          1       0.042717         3.3984      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@10'  }    {'shift'}       0.97        0.92          1       0.042717         1.5731      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@8'   }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL@6'   }    {'shift'}       0.95        0.87          1       0.042717         2.4358      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@20'  }    {'shift'}       0.97        0.94          1       0.042717        0.88647      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@18'  }    {'shift'}       0.93        0.81          1       0.042717         4.0083      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@16'  }    {'shift'}       0.92         0.8          1       0.042717          4.118      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@14'  }    {'shift'}       0.91        0.77          1       0.042717         4.4491      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@12'  }    {'shift'}       0.98        0.94          1       0.042717         1.9541      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'Pcross' }    {'shift'}       0.94        0.83          1       0.042717         4.2189      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'CL_mean'}    {'shift'}    0.97625      0.9475     0.9975       0.042717        0.73926      20         5  
+    {'E2'}    {'GREIT2D@1|poly3'        }    {'OD_mean'}    {'shift'}    0.96375      0.9125    0.99875       0.042717         1.4842      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@20'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@18'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@16'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@14'  }    {'shift'}       0.98        0.94          1       0.042717         1.9127      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@12'  }    {'shift'}       0.96        0.88          1       0.042717          4.004      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@10'  }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@8'   }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL@6'   }    {'shift'}       0.93        0.81          1       0.042717         4.0083      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@20'  }    {'shift'}       0.95        0.86          1       0.042717         3.2951      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@18'  }    {'shift'}       0.95        0.85          1       0.042717         4.9284      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@16'  }    {'shift'}       0.94        0.83          1       0.042717         4.2189      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@14'  }    {'shift'}       0.93        0.81          1       0.042717         4.0764      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@12'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@10'  }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@8'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD@6'   }    {'shift'}          1           1          1       0.042717              0      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'Pcross' }    {'shift'}       0.94        0.83          1       0.042717         4.2189      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'CL_mean'}    {'shift'}    0.97125     0.92875     0.9975       0.042717         1.2194      20         5  
+    {'E2'}    {'GREIT2D@1|movmean3'     }    {'OD_mean'}    {'shift'}    0.97125       0.925          1       0.042717         1.4674      20         5  
+
+=== 20261202_125805_rev_m1_rec finished: OK (17.2 s)
